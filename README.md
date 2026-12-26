@@ -1,6 +1,6 @@
 # parallel
 
-iPod nano 5 的 **Cover Flow** × 液态玻璃（Liquid Glass）设计语言的 Windows 桌面音乐播放器，用 Electron + 原生 Web 实现。
+iPod nano 5 的 Cover Flow 为基底的 Windows 桌面音乐播放器，用 Electron + 原生 Web 实现。
 
 ![platform](https://img.shields.io/badge/platform-Windows-0078d4)
 ![electron](https://img.shields.io/badge/electron-33-2b2e3b)
@@ -17,7 +17,6 @@ iPod nano 5 的 **Cover Flow** × 液态玻璃（Liquid Glass）设计语言的 
 
 ### Cover Flow 与界面
 - 3D 封面流：滚轮 / 拖拽 / 键盘 ←→ 浏览，Enter 或点击中心封面播放，带镜面倒影
-- Click Wheel 复刻轮盘：沿圆环滑动浏览、分区点击控制，设置中可开关
 - 液态玻璃界面 + 专辑色调氛围背景；全单色 SVG 图标
 - 主题：深色液态 / 浅色 nano / 自定义强调色
 

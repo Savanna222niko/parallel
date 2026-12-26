@@ -1,0 +1,179 @@
+/* ============================================================================
+   parallel · VOLUME —— 极简黑白反相音量组件
+   严格按 16:9 舞台构图：纯黑背景 / 白色细长音量条 / parallel 动态反相 / 三位读数
+   ============================================================================ */
+/* 底栏音量条：方形直角矩形，进度覆盖 parallel；默认 18% 黑，悬停 70% 黑 */
+:root[data-theme] body #pv-trigger {
+  order: 4;
+  position: relative;
+  display: block;
+  width: clamp(150px, 16.5vw, 270px);
+  height: 22px;
+  padding: 0;
+  margin: 0 4px 0 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #16150f;
+  box-shadow: none;
+  outline: none !important;
+  overflow: hidden;
+  cursor: ew-resize;
+  flex: none;
+  font-family: "Agency FB", "Bahnschrift", "Segoe UI", sans-serif !important;
+  line-height: 1;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  --pv-p: 0%;
+}
+:root[data-theme] body #pv-trigger .pv-t-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0%;
+  border-radius: 0;
+  background-color: rgba(22, 21, 15, .18);
+  pointer-events: none;
+  transition: background-color .2s ease;
+}
+:root[data-theme] body #pv-trigger:hover .pv-t-fill,
+:root[data-theme] body #pv-trigger:active .pv-t-fill {
+  background-color: rgba(22, 21, 15, .70);
+}
+:root[data-theme] body #pv-trigger .pv-t-word,
+:root[data-theme] body #pv-trigger .pv-t-num {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(22, 21, 15, .72);
+  pointer-events: none;
+  white-space: nowrap;
+  line-height: 1;
+  transition: color .2s ease;
+}
+:root[data-theme] body #pv-trigger .pv-t-word {
+  right: 14.8%;
+  font-family: "Agency FB", "Bahnschrift", "Segoe UI", sans-serif !important;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: .16em;
+}
+:root[data-theme] body #pv-trigger .pv-t-num {
+  right: 1.5%;
+  font-family: "Agency FB", "Bahnschrift", "Segoe UI", sans-serif !important;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  font-variant-numeric: tabular-nums;
+}
+/* 已被进度覆盖的文字层：与填充边界严格同步裁切 */
+:root[data-theme] body #pv-trigger .pv-t-lit {
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+  overflow: hidden;
+  clip-path: inset(0 calc(100% - var(--pv-p, 0%)) 0 0);
+}
+:root[data-theme] body #pv-trigger .pv-t-lit .pv-t-word,
+:root[data-theme] body #pv-trigger .pv-t-lit .pv-t-num {
+  color: #16150f;
+}
+/* 悬停时填充变深到 70%，覆盖区文字转为白色保证清晰 */
+:root[data-theme] body #pv-trigger:hover .pv-t-lit .pv-t-word,
+:root[data-theme] body #pv-trigger:hover .pv-t-lit .pv-t-num,
+:root[data-theme] body #pv-trigger:active .pv-t-lit .pv-t-word,
+:root[data-theme] body #pv-trigger:active .pv-t-lit .pv-t-num {
+  color: #ffffff;
+}
+
+/* 全屏舞台：黑底 + 16:9 比例容器，窗口不是 16:9 时上下/左右留纯黑 */
+#parallel-volume {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .12s linear, visibility 0s linear .12s;
+  font-family: "Agency FB", "Bahnschrift", "Segoe UI", sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+#parallel-volume.open {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity .12s linear;
+}
+#parallel-volume,
+#parallel-volume * { box-sizing: border-box; }
+#parallel-volume .pv-stage {
+  position: relative;
+  width: min(100vw, 177.7778vh);
+  height: min(100vh, 56.25vw);
+  container-type: size;
+  background: #000;
+  overflow: hidden;
+}
+#parallel-volume .pv-bar {
+  position: absolute;
+  left: 10.66cqw;
+  top: calc(50% - 2.125cqw);
+  width: 78.68cqw;
+  height: 4.25cqw;
+  border: 0.18cqw solid #fff;
+  border-radius: 0;
+  background: #000;
+  isolation: isolate;
+  cursor: ew-resize;
+  touch-action: none;
+  outline: none;
+  transform: scaleY(1);
+  transform-origin: 50% 50%;
+  transition: transform .07s linear;
+}
+#parallel-volume .pv-bar.is-dragging { transform: scaleY(.94); }
+#parallel-volume .pv-bar:focus-visible { outline: 1px solid rgba(255, 255, 255, .55); outline-offset: .55cqw; }
+#parallel-volume .pv-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0%;
+  background: #fff;
+  pointer-events: none;
+}
+#parallel-volume .pv-word,
+#parallel-volume .pv-readout {
+  position: absolute;
+  top: 49.5%;
+  transform: translateY(-50%);
+  color: #fff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  white-space: nowrap;
+  line-height: 1;
+}
+#parallel-volume .pv-word {
+  right: 11.98cqw;
+  font-size: 2.56cqw;
+  font-weight: 400;
+  letter-spacing: .33cqw;
+}
+#parallel-volume .pv-readout {
+  right: 1.14cqw;
+  display: inline-flex;
+  justify-content: flex-end;
+  width: 6.25cqw;
+  font-size: 3.2cqw;
+  font-weight: 700;
+  letter-spacing: .13cqw;
+  font-variant-numeric: tabular-nums;
+}

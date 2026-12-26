@@ -1,0 +1,62 @@
+general:
+  lite-server: 'http://127.0.0.1:12340'
+  media-user-token: ''
+  language: 'zh-Hans-CN'
+  max-memory-limit: 256
+  proxy: ''
+  storefront: 'cn'
+  authorization-token: ''
+  exit-on-error: false
+media:
+  get-m3u8-mode: 'hires'
+  alac-max: 192000
+  atmos-max: 2768
+  aac-type: 'aac-lc'
+  alac-fix: true
+  mv:
+    audio-type: 'atmos'
+    max: 2160
+paths:
+  alac: 'D:\Doubao\doub\Doubao\chats\2026-11-26\new-chat-1\parallel\音乐库'
+  atmos: 'D:\Doubao\doub\Doubao\chats\2026-11-26\new-chat-1\parallel\音乐库'
+  aac: 'D:\Doubao\doub\Doubao\chats\2026-11-26\new-chat-1\parallel\音乐库'
+  mv: 'D:\Doubao\doub\Doubao\chats\2026-11-26\new-chat-1\parallel\音乐库\MV'
+  album-folder: '{AlbumName}'
+  playlist-folder: '{PlaylistName}'
+  artist-folder: ''
+  song-file: '{SongNumer}. {SongName}'
+  limit-max: 200
+  explicit: '[E]'
+  clean: '[C]'
+  apple-master: '[M]'
+metadata:
+  lyrics:
+    save-file: false
+    embed: true
+    type: 'lyrics'
+    format: 'lrc'
+    extra: ''
+  artwork:
+    embed: true
+    size: '1400x1400'
+    format: 'jpg'
+    save-artist: false
+    save-animated: false
+    emby-animated: false
+    dl-for-playlist: false
+  tags:
+    sort-order: true
+    itunes-id: true
+    use-songinfo-for-playlist: false
+convert:
+  after-download: false
+  format: 'flac'
+  keep-original: false
+  skip-if-source-matches: true
+  ffmpeg-path: 'ffmpeg'
+  extra-args: ''
+  with-metadata: true
+  warn-lossy-to-lossless: true
+  skip-lossy-to-lossless: true
+  check-bad-alac: false
+  delete-bad-alac: false

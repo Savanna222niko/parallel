@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "spine-release-1",
+  "id": "jay-chou-qilixiang-tw-2004-cd-vcd",
+  "albumKey": "七里香",
+  "artistCredit": "周杰倫",
+  "albumTitle": "七里香",
+  "release": {
+    "mbid": "bf546753-256b-43cb-9310-e78d5b341075",
+    "releaseGroupId": "f13d05fa-0e8d-3731-be94-2ca5cfaf5dc0",
+    "title": "七里香",
+    "artist": "周杰倫",
+    "date": "2004-08-03",
+    "year": "2004",
+    "country": "TW",
+    "status": "Official",
+    "format": "CD + VCD",
+    "discCount": 2,
+    "trackCount": 10,
+    "barcode": "4716331042928",
+    "catalogNumber": "AFD0429 B101007",
+    "label": "Alfa Music",
+    "media": [
+      { "position": 1, "format": "CD", "trackCount": 10 },
+      { "position": 2, "format": "VCD", "trackCount": 2 }
+    ],
+    "sourceUrl": "https://musicbrainz.org/release/bf546753-256b-43cb-9310-e78d5b341075",
+    "discogsUrl": "https://www.discogs.com/release/10601608"
+  },
+  "edition": "台湾标准版 CD + VCD（纸质全包滑套 + 透明宝石盒 + 白色全页 OBI）",
+  "packaging": "slipcase-jewel",
+  "dimensions": {
+    "jewelCase": {
+      "widthCm": 12.5,
+      "heightCm": 14.2,
+      "depthCm": 1.04,
+      "status": "verified",
+      "source": "标准 CD jewel case 通用工业规格",
+      "note": "142 × 125 × 10.4 mm；非本专辑单件实测"
+    },
+    "slipcase": {
+      "widthCm": 12.9,
+      "heightCm": 14.62,
+      "depthCm": 1.3,
+      "status": "estimated",
+      "source": "依据公开实拍相对比例估算；无官方或实测尺寸",
+      "note": "滑套深度 13.0 mm 作为架上次序可见的侧脊宽度；高度 146.2 mm"
+    },
+    "booklet": {
+      "widthCm": 12,
+      "heightCm": 12,
+      "status": "estimated",
+      "note": "歌词本与光盘同径估算，不是侧脊尺寸依据"
+    }
+  },
+  "designEvidence": {
+    "colors": {
+      "spineGround": "#151413",
+      "ink": "#ece4d6",
+      "accent": "#8d7c63"
+    },
+    "facts": [
+      "7788 与 BigGo 公共实拍可确认存在白色全页 OBI、外纸滑套与透明宝石盒；滑套背面右侧为黑色纵带并印白色「周杰倫 七里香 Jay」字标。",
+      "Thryft 公共实拍确认正面照片、封底与歌词本页面；CAA 正面作为干净封面基准。",
+      "Discogs release/10601608 Notes 标明 thick case + slipcover + booklet。",
+      "没有取得滑套侧脊或内盒书脊的正拍/平扫；具体字体排布、字号、标徽位置均为重建推定。"
+    ],
+    "reconstructionBasis": "深炭黑纸面取自滑套黑色纵带；白色书法字标取自专辑封面原有「周杰倫 七里香 Jay」；Alfa Music、目录号、CD+VCD、2004 来自 MusicBrainz 与盘面实拍。版式按真实发行版侧脊常见排布重建，属于 Reconstructed，不是原版扫描。"
+  },
+  "reconstruction": {
+    "ground": "#151413",
+    "ink": "#ece4d6",
+    "accent": "#8d7c63",
+    "muted": "#9a9082",
+    "title": "周杰倫 七里香",
+    "titleSecondary": "Jay",
+    "topLine": "ALFA MUSIC",
+    "footLine": "AFD0429 B101007",
+    "footSub": "CD + VCD · 2004 · TW",
+    "referenceCover": "source/front-caa-1200.jpg"
+  },
+  "generated": {
+    "theme": "clay",
+    "paper": "#151413",
+    "ink": "#ece4d6",
+    "accent": "#8d7c63",
+    "sub": "周杰倫 · 2004"
+  },
+  "original": {
+    "asset": "",
+    "reason": "该发行版尚无滑套/内盒侧脊的正拍或平扫；Cover Art Archive 仅提供正面，不用其他版本或照片裁切冒充 Original。"
+  },
+  "provenance": {
+    "release": "https://musicbrainz.org/release/bf546753-256b-43cb-9310-e78d5b341075",
+    "cover": "https://coverartarchive.org/release/bf546753-256b-43cb-9310-e78d5b341075/front-1200",
+    "photos": [
+      "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+      "https://biggo.com.tw/s/%E5%91%A8%E5%82%91%E5%80%AB%EF%BC%9A%E4%B8%83%E9%87%8C%E9%A6%99%20%E5%81%B4%E6%A8%99",
+      "https://ecywang.com/pic/%E4%B8%83%E9%87%8C%E9%A6%99%E4%B8%93%E8%BE%91%E5%86%99%E7%9C%9F/"
+    ],
+    "sources": [
+      {
+        "kind": "cover-scan",
+        "label": "Cover Art Archive 正面（MusicBrainz release bf546753）",
+        "url": "https://coverartarchive.org/release/bf546753-256b-43cb-9310-e78d5b341075/front-1200",
+        "local": "source/front-caa-1200.jpg",
+        "trust": 0.85,
+        "use": "封面基准、书法字标依据"
+      },
+      {
+        "kind": "public-listing-photo",
+        "label": "BigGo 公共实拍：附側標及外紙盒",
+        "url": "https://aka.doubaocdn.com/l/ebvx5BL0Bf",
+        "local": "source/slipcase-photo-biggo.jpg",
+        "trust": 0.66,
+        "use": "确认滑套、白色全页 OBI、黑色纵带字标与包装组合"
+      },
+      {
+        "kind": "public-auction-photo",
+        "label": "7788 阿爾發首版收藏拼图",
+        "url": "https://pic13.997788.com/_pic_auction/00/08/30/86/8308605.jpg",
+        "local": "source/first-edition-photo-7788.jpg",
+        "trust": 0.68,
+        "use": "确认双碟 CD+VCD、透明托盘、封底/歌词本与整体配色"
+      }
+    ]
+  },
+  "knownGaps": [
+    "侧脊原版平扫/正拍未取得，Original 不可用",
+    "滑套实测尺寸、纸厚、开口方向未实测（13.0 × 146.2 mm 为估算）",
+    "OBI 尺寸与是否每张量产版附带未确认，OBI 下方侧脊印刷未直接观察"
+  ]
+}

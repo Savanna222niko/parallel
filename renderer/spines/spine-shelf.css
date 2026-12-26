@@ -1,0 +1,279 @@
+/* CD Spine Shelf — release-bound physical spines.
+   Crisp vector art, real mm proportion, no popups/tooltips, restrained dark room. */
+
+#c3-archive {
+  --cds-height: clamp(340px, 60vh, 620px);
+  background:
+    radial-gradient(64% 92% at 28% 0%, rgba(58, 31, 36, .44) 0%, transparent 64%),
+    linear-gradient(180deg, #0a0808 0%, #070606 56%, #040404 100%);
+}
+
+#c3-spine-shelf {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+}
+
+.cds-scroll {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-y;
+  outline: none;
+  -webkit-overflow-scrolling: touch;
+}
+.cds-scroll::-webkit-scrollbar { display: none; }
+.cds-scroll.dragging { cursor: grabbing; }
+
+.cds-track {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  flex: 0 0 auto;
+  min-width: max-content;
+  height: var(--cds-height);
+  padding: 0 clamp(96px, 16vw, 260px);
+  margin: auto 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* the shelf board: one quiet lip directly under the cases */
+#c3-spine-shelf::before {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  top: calc(50% + var(--cds-height) / 2 - 1px);
+  height: clamp(26px, 5vh, 50px);
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(228, 211, 193, .14) 0%, rgba(104, 85, 74, .18) 4%, rgba(11, 8, 8, .94) 18%, rgba(4, 3, 3, .98) 100%);
+  box-shadow: 0 22px 80px rgba(0, 0, 0, .78);
+  border-top: 1px solid rgba(239, 225, 210, .11);
+}
+
+.cds-card {
+  position: relative;
+  flex: 0 0 auto;
+  width: calc(var(--cds-height) * var(--spine-height-scale, 1) * var(--spine-ratio, .074));
+  height: calc(var(--cds-height) * var(--spine-height-scale, 1));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 1px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transform: translate3d(0, 0, 0);
+  transition: transform .26s cubic-bezier(.2, .85, .25, 1), opacity .32s ease, filter .26s ease;
+  -webkit-tap-highlight-color: transparent;
+  will-change: transform;
+}
+.cds-card:focus { outline: none; }
+.cds-card:focus-visible .cds-spine-face {
+  box-shadow: 0 0 0 1px rgba(238, 228, 214, .62), 0 14px 24px -8px rgba(0, 0, 0, .8);
+}
+.cds-card.is-selected { transform: translate3d(0, -3px, 0); }
+.cds-card.is-hover,
+.cds-card:hover { transform: translate3d(0, -9px, 0); z-index: 2; }
+.cds-card.is-selected.is-hover,
+.cds-card.is-selected:hover { transform: translate3d(0, -9px, 0); }
+.cds-scroll.dragging .cds-card { transform: translate3d(0, 0, 0) !important; }
+
+.cds-spine-face {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  border-radius: 1px;
+  background: #0d0c0b;
+  box-shadow:
+    0 12px 20px -8px rgba(0, 0, 0, .78),
+    0 2px 4px rgba(0, 0, 0, .5),
+    inset 0 0 0 1px rgba(255, 255, 255, .065);
+  transition: box-shadow .24s ease;
+}
+.cds-card.is-hover .cds-spine-face,
+.cds-card:hover .cds-spine-face {
+  box-shadow:
+    0 24px 32px -10px rgba(0, 0, 0, .84),
+    0 5px 12px rgba(0, 0, 0, .55),
+    inset 0 0 0 1px rgba(255, 255, 255, .13);
+}
+.cds-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  -webkit-user-drag: none;
+  background: #111;
+}
+.cds-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, .10) 0%, rgba(255, 255, 255, .015) 12%, transparent 24%, transparent 82%, rgba(0, 0, 0, .22) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, .09) 0%, transparent 7%, transparent 92%, rgba(0, 0, 0, .30) 100%);
+}
+
+/* state switch — the only chrome on the shelf */
+#c3-spine-states {
+  position: absolute;
+  z-index: 9;
+  top: clamp(20px, 3.2vh, 36px);
+  right: clamp(24px, 2.7vw, 52px);
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.7vw, 26px);
+  transition: opacity .2s ease;
+}
+#c3-archive.cds-extracting #c3-spine-states { opacity: 0; pointer-events: none; }
+#c3-spine-states button {
+  position: relative;
+  margin: 0;
+  padding: 4px 0 7px;
+  border: 0;
+  background: transparent;
+  color: rgba(236, 229, 219, .34);
+  font: 500 clamp(8.5px, .62vw, 10.5px)/1 "Cascadia Mono", Consolas, ui-monospace, monospace;
+  letter-spacing: .18em;
+  cursor: pointer;
+  transition: color .2s ease;
+}
+#c3-spine-states button::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: rgba(238, 227, 211, .88);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform .24s cubic-bezier(.2, .8, .2, 1);
+}
+#c3-spine-states button:hover { color: rgba(236, 229, 219, .72); }
+#c3-spine-states button:focus { outline: none; }
+#c3-spine-states button:focus-visible { color: rgba(236, 229, 219, .88); }
+#c3-spine-states button.is-active { color: rgba(244, 237, 226, .94); }
+#c3-spine-states button.is-active::after { transform: scaleX(1); }
+
+/* extraction: pull the hovered case out, turn the spine face into the front cover */
+#c3-archive.cds-extracting .cds-card {
+  opacity: 0;
+  filter: blur(2px);
+  transform: translate3d(0, 8px, 0) scale(.99);
+  pointer-events: none;
+  transition: opacity .26s ease, transform .34s ease, filter .26s ease;
+}
+#c3-archive.cds-extracting .cds-card.is-extracting {
+  opacity: 0;
+  transform: translate3d(0, -6px, 0) scale(1.02);
+  filter: none;
+  transition: opacity .12s ease;
+}
+
+.cds-extract {
+  position: absolute;
+  z-index: 25;
+  pointer-events: none;
+  transform-style: preserve-3d;
+  perspective: 1400px;
+  will-change: transform;
+  transition: transform .5s cubic-bezier(.2, .85, .24, 1);
+}
+.cds-extract-front {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: #0c0c0e;
+  overflow: hidden;
+  border-radius: 1px;
+  transform-origin: left center;
+  transform: rotateY(-90deg);
+  backface-visibility: hidden;
+  box-shadow: 0 34px 56px -16px rgba(0, 0, 0, .82), 0 0 0 1px rgba(255, 255, 255, .10);
+  transition: transform .46s cubic-bezier(.22, .8, .24, 1);
+}
+.cds-extract-front img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cds-extract-spine {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  transform: translateZ(.2px);
+  box-shadow: 0 24px 38px -14px rgba(0, 0, 0, .85), 0 0 0 1px rgba(255, 255, 255, .08);
+  transition: opacity .16s ease .24s;
+}
+.cds-extract-spine img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+.cds-extract.is-turned .cds-extract-front { transform: rotateY(0deg); }
+.cds-extract.is-turned .cds-extract-spine { opacity: 0; }
+
+/* Re-enable the caption for the spine shelf: it carries the release metadata
+   that the 3D focus view intentionally omits. */
+#c3-archive:not(.leaving) #c3-hover-label { display: flex !important; }
+
+/* hover/selected caption: one line + release/source metadata, no tooltip box */
+#c3-hover-label {
+  z-index: 12;
+  max-width: min(620px, 72vw);
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 0;
+  padding-bottom: 16px;
+}
+#c3-hover-label small {
+  flex: 1 0 100%;
+  margin-top: 6px;
+  text-align: center;
+  font: 400 clamp(8px, .62vw, 10px)/1.35 "Cascadia Mono", Consolas, ui-monospace, monospace;
+  letter-spacing: .065em;
+  color: rgba(240, 231, 220, .58);
+  text-shadow: 0 2px 16px rgba(0, 0, 0, .96);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cds-shelf-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(236, 229, 219, .5);
+  font: 500 11px/1.6 "Cascadia Mono", Consolas, ui-monospace, monospace;
+  letter-spacing: .1em;
+}
+
+@media (max-width: 980px) {
+  #c3-archive { --cds-height: clamp(300px, 54vh, 500px); }
+  #c3-spine-states { gap: 12px; }
+  #c3-spine-states button { letter-spacing: .12em; }
+}

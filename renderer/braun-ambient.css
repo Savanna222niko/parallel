@@ -1,0 +1,51 @@
+/* =========================================================================
+   Braun 皮肤 · 恢复「背景随专辑主题色融合」
+   braun.css 把 .ambient / #ambient-dim 隐藏、并把 Cover Flow 舞台写死成
+   不透明暗室；这里只在 Cover Flow 视图里放行环境光层，让模糊封面
+   （专辑主题色）重新透到背景里。顶栏 / 底栏的 Braun 纸面风格不动。
+   ========================================================================= */
+
+:root[data-theme] body.in-flow .ambient,
+:root[data-theme] body.in-flow #ambient-dim,
+:root[data-theme] body.expanded .ambient,
+:root[data-theme] body.expanded #ambient-dim {
+  display: block !important;
+}
+
+/* 舞台底不再用不透明的 #0B0C0E 盖住环境光 */
+:root[data-theme] body.in-flow #view-flow {
+  background: transparent !important;
+  border-top-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* =========================================================================
+   沉浸模式：整窗都透专辑色，不再出现「涂黑的下边框」
+   braun.css 在 body.immersive::before 上铺了一层暗室聚光渐变（z-index:1，
+   压在环境光之上）：它把专辑色整个盖住，而且只铺到两栏之间区域的大小，
+   上下栏滑走后空出来的那块就变成一条黑边。这里：
+   1) 让这层不再绘制，露出与正常态一致的专辑色环境光；
+   2) 让展开页 / 封面流舞台在上下栏滑走时顺势撑满整窗，内容以整窗居中，
+      底部不再是空黑档；过渡曲线与上下栏滑动一致。
+   ========================================================================= */
+:root[data-theme] body.in-flow.immersive::before,
+:root[data-theme] body.immersive.expanded::before {
+  background: none !important;
+}
+
+:root[data-theme] body.in-flow #expanded,
+:root[data-theme] body.expanded #expanded,
+:root[data-theme] body.in-flow #view-flow {
+  transition: margin-top .42s cubic-bezier(.22,.82,.24,1), margin-bottom .42s cubic-bezier(.22,.82,.24,1);
+}
+:root[data-theme] body.immersive:not(.immersive-peek).expanded #expanded,
+:root[data-theme] body.in-flow.immersive:not(.immersive-peek):not(.expanded) #view-flow {
+  margin-top: -88px;    /* 顶栏高度（Braun 固定 88px） */
+  margin-bottom: -155px; /* 底栏高度（Braun 固定 155px） */
+}
+
+/* 底栏：播放下方、进度刻度上方那条浅白横线（braun.css 的 .p-progress::before）去掉 */
+:root[data-theme] body #player .p-progress::before {
+  content: none !important;
+  display: none !important;
+}

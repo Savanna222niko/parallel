@@ -1,0 +1,22 @@
+# 依赖与运行时
+node_modules/
+package-lock.json.bak
+.venv-musicdl/
+__pycache__/
+*.pyc
+
+# 二进制运行时（体积大 / 第三方分发，按 README 自行下载）
+bin/ffmpeg.exe
+bin/apple-music/amdl.exe
+
+# 用户数据与受版权保护的示例音频
+bin/apple-music/__MUSIC_DIR__/
+音乐库/
+示例音乐/
+*.log
+*.tmp
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini

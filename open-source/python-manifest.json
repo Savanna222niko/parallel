@@ -1,0 +1,969 @@
+[
+  {
+    "name": "aigpy",
+    "version": "2022.7.8.1",
+    "license": "MIT",
+    "licenseField": "MIT Licence",
+    "classifiers": [],
+    "urls": [],
+    "folder": "python/aigpy-2022.7.8.1",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "av",
+    "version": "17.1.0",
+    "license": "BSD-3-Clause",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/PyAV-Org/PyAV/issues",
+      "https://github.com/PyAV-Org/PyAV",
+      "https://pyav.basswood-io.com"
+    ],
+    "folder": "python/av-17.1.0",
+    "licenseFiles": [
+      "licenses/LICENSE.txt"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "beautifulsoup4",
+    "version": "4.15.0",
+    "license": "MIT",
+    "licenseField": "MIT License",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://www.crummy.com/software/BeautifulSoup/bs4/download/",
+      "https://www.crummy.com/software/BeautifulSoup/bs4/"
+    ],
+    "folder": "python/beautifulsoup4-4.15.0",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "bleach",
+    "version": "6.4.0",
+    "license": "Apache Software License",
+    "licenseField": "Apache Software License",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/mozilla/bleach"
+    ],
+    "folder": "python/bleach-6.4.0",
+    "licenseFiles": [
+      "licenses/LICENSE",
+      "licenses/bleach/_vendor/html5lib-1.1.dist-info/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "brotli",
+    "version": "1.2.1",
+    "license": "MIT",
+    "licenseField": "MIT",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/google/brotli"
+    ],
+    "folder": "python/brotli-1.2.1",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20",
+    "license": "MPL-2.0",
+    "licenseField": "MPL-2.0",
+    "classifiers": [
+      "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "urls": [
+      "https://github.com/certifi/python-certifi"
+    ],
+    "folder": "python/certifi-2026.11.20",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "license": "MIT-0",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://cffi.readthedocs.io/",
+      "https://cffi.readthedocs.io/en/latest/whatsnew.html",
+      "https://github.com/python-cffi/cffi/releases",
+      "https://groups.google.com/forum/#!forum/python-cffi",
+      "https://github.com/python-cffi/cffi",
+      "https://github.com/python-cffi/cffi/issues"
+    ],
+    "folder": "python/cffi-2.1.1",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.3",
+    "license": "MIT",
+    "licenseField": "MIT",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+      "https://charset-normalizer.readthedocs.io/",
+      "https://github.com/jawah/charset_normalizer",
+      "https://github.com/jawah/charset_normalizer/issues"
+    ],
+    "folder": "python/charset-normalizer-3.5.3",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "click",
+    "version": "8.5.1",
+    "license": "BSD-3-Clause",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://click.palletsprojects.com/page/changes/",
+      "https://discord.gg/pallets",
+      "https://click.palletsprojects.com/",
+      "https://palletsprojects.com/donate",
+      "https://github.com/pallets/click/"
+    ],
+    "folder": "python/click-8.5.1",
+    "licenseFiles": [
+      "licenses/LICENSE.txt"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "license": "BSD",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "urls": [
+      "https://github.com/tartley/colorama"
+    ],
+    "folder": "python/colorama-0.4.6",
+    "licenseFiles": [
+      "licenses/LICENSE.txt"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "construct",
+    "version": "2.8.8",
+    "license": "MIT",
+    "licenseField": "MIT",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "http://construct.readthedocs.org"
+    ],
+    "folder": "python/construct-2.8.8",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "cryptography",
+    "version": "46.0.7",
+    "license": "Apache-2.0 OR BSD-3-Clause",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/pyca/cryptography",
+      "https://cryptography.io/",
+      "https://github.com/pyca/cryptography/",
+      "https://github.com/pyca/cryptography/issues",
+      "https://cryptography.io/en/latest/changelog/"
+    ],
+    "folder": "python/cryptography-46.0.7",
+    "licenseFiles": [
+      "licenses/LICENSE",
+      "licenses/LICENSE.APACHE",
+      "licenses/LICENSE.BSD"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "curl_cffi",
+    "version": "0.17.1",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/lexiforest/curl_cffi"
+    ],
+    "folder": "python/curl_cffi-0.17.1",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "emoji",
+    "version": "2.16.0",
+    "license": "BSD",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "urls": [
+      "https://github.com/carpedm20/emoji/"
+    ],
+    "folder": "python/emoji-2.16.0",
+    "licenseFiles": [
+      "licenses/LICENSE.txt"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "fake-useragent",
+    "version": "2.2.0",
+    "license": "Apache-2.0",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/fake-useragent/fake-useragent"
+    ],
+    "folder": "python/fake-useragent-2.2.0",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "filetype",
+    "version": "1.2.0",
+    "license": "MIT",
+    "licenseField": "MIT",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/h2non/filetype.py"
+    ],
+    "folder": "python/filetype-1.2.0",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "idna",
+    "version": "3.22",
+    "license": "BSD-3-Clause",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/kjd/idna/blob/master/HISTORY.md",
+      "https://github.com/kjd/idna/issues",
+      "https://github.com/kjd/idna"
+    ],
+    "folder": "python/idna-3.22",
+    "licenseFiles": [
+      "licenses/LICENSE.md"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "json_repair",
+    "version": "0.64.10",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/mangiucugna/json_repair/",
+      "https://github.com/mangiucugna/json_repair/issues",
+      "https://mangiucugna.github.io/json_repair/"
+    ],
+    "folder": "python/json_repair-0.64.10",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "lxml",
+    "version": "6.2.1",
+    "license": "BSD-3-Clause",
+    "licenseField": "BSD-3-Clause",
+    "classifiers": [],
+    "urls": [
+      "https://lxml.de/",
+      "https://github.com/lxml/lxml",
+      "https://bugs.launchpad.net/lxml"
+    ],
+    "folder": "python/lxml-6.2.1",
+    "licenseFiles": [
+      "licenses/LICENSE.txt",
+      "licenses/LICENSES.txt"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "m3u8",
+    "version": "6.0.0",
+    "license": "MIT",
+    "licenseField": "MIT",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/globocom/m3u8"
+    ],
+    "folder": "python/m3u8-6.0.0",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.4.0",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://markdown-it-py.readthedocs.io",
+      "https://github.com/executablebooks/markdown-it-py"
+    ],
+    "folder": "python/markdown-it-py-4.4.0",
+    "licenseFiles": [
+      "licenses/LICENSE",
+      "licenses/LICENSE.markdown-it"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/executablebooks/mdurl"
+    ],
+    "folder": "python/mdurl-0.1.2",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "musicdl",
+    "version": "2.14.2",
+    "license": "PolyForm-Noncommercial-1.0.0",
+    "licenseField": "PolyForm-Noncommercial-1.0.0",
+    "classifiers": [
+      "License :: Free for non-commercial use"
+    ],
+    "urls": [
+      "https://github.com/CharlesPikachu/musicdl"
+    ],
+    "folder": "python/musicdl-2.14.2",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "mutagen",
+    "version": "1.48.1",
+    "license": "GPL-2.0-or-later",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://mutagen.readthedocs.io",
+      "https://github.com/quodlibet/mutagen"
+    ],
+    "folder": "python/mutagen-1.48.1",
+    "licenseFiles": [
+      "licenses/COPYING"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "nodejs-wheel",
+    "version": "24.19.0",
+    "license": "MIT",
+    "licenseField": "Copyright 2023 Jinzhe Zeng\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software w",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/njzjz/nodejs-wheel"
+    ],
+    "folder": "python/nodejs-wheel-24.19.0",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "nodejs-wheel-binaries",
+    "version": "24.19.0",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/njzjz/nodejs-wheel"
+    ],
+    "folder": "python/nodejs-wheel-binaries-24.19.0",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "orjson",
+    "version": "3.13.0",
+    "license": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: Apache Software License",
+      "License :: OSI Approved :: MIT License",
+      "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "urls": [
+      "https://github.com/ijl/orjson/blob/master/CHANGELOG.md",
+      "https://github.com/ijl/orjson"
+    ],
+    "folder": "python/orjson-3.13.0",
+    "licenseFiles": [
+      "licenses/LICENSE-APACHE",
+      "licenses/LICENSE-MIT",
+      "licenses/LICENSE-MPL-2.0"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "pathvalidate",
+    "version": "3.3.1",
+    "license": "MIT",
+    "licenseField": "MIT License",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/thombashi/pathvalidate",
+      "https://github.com/thombashi/pathvalidate/blob/master/CHANGELOG.md",
+      "https://pathvalidate.rtfd.io/",
+      "https://github.com/thombashi/pathvalidate/issues"
+    ],
+    "folder": "python/pathvalidate-3.3.1",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "pip",
+    "version": "26.3.1",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://pip.pypa.io/en/stable/news/",
+      "https://pip.pypa.io",
+      "https://pip.pypa.io/",
+      "https://github.com/pypa/pip"
+    ],
+    "folder": "python/pip-26.3.1",
+    "licenseFiles": [
+      "licenses/LICENSE.txt",
+      "licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+      "licenses/src/pip/_vendor/certifi/LICENSE",
+      "licenses/src/pip/_vendor/distlib/LICENSE.txt",
+      "licenses/src/pip/_vendor/distro/LICENSE",
+      "licenses/src/pip/_vendor/idna/LICENSE.md",
+      "licenses/src/pip/_vendor/msgpack/COPYING",
+      "licenses/src/pip/_vendor/packaging/LICENSE",
+      "licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
+      "licenses/src/pip/_vendor/packaging/LICENSE.BSD",
+      "licenses/src/pip/_vendor/pkg_resources/LICENSE",
+      "licenses/src/pip/_vendor/platformdirs/LICENSE",
+      "licenses/src/pip/_vendor/pygments/LICENSE",
+      "licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
+      "licenses/src/pip/_vendor/requests/LICENSE",
+      "licenses/src/pip/_vendor/resolvelib/LICENSE",
+      "licenses/src/pip/_vendor/rich/LICENSE",
+      "licenses/src/pip/_vendor/tomli/LICENSE",
+      "licenses/src/pip/_vendor/tomli_w/LICENSE",
+      "licenses/src/pip/_vendor/truststore/LICENSE",
+      "licenses/src/pip/_vendor/urllib3/LICENSE.txt"
+    ],
+    "role": "Python 虚拟环境基础工具（非应用直接调用）"
+  },
+  {
+    "name": "platformdirs",
+    "version": "4.16.0",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://platformdirs.readthedocs.io/en/latest/changelog.html",
+      "https://platformdirs.readthedocs.io",
+      "https://github.com/tox-dev/platformdirs",
+      "https://github.com/tox-dev/platformdirs/issues"
+    ],
+    "folder": "python/platformdirs-4.16.0",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "prettytable",
+    "version": "3.19.0",
+    "license": "BSD-3-Clause",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/prettytable/prettytable/releases",
+      "https://tidelift.com/subscription/pkg/pypi-prettytable?utm_source=pypi-prettytable&utm_medium=pypi",
+      "https://github.com/prettytable/prettytable"
+    ],
+    "folder": "python/prettytable-3.19.0",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "prompt_toolkit",
+    "version": "3.0.53",
+    "license": "BSD",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "urls": [
+      "https://github.com/prompt-toolkit/python-prompt-toolkit",
+      "https://python-prompt-toolkit.readthedocs.io/en/stable/"
+    ],
+    "folder": "python/prompt_toolkit-3.0.53",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "protobuf",
+    "version": "6.33.6",
+    "license": "3-Clause BSD",
+    "licenseField": "3-Clause BSD License",
+    "classifiers": [],
+    "urls": [
+      "https://developers.google.com/protocol-buffers/"
+    ],
+    "folder": "python/protobuf-6.33.6",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "puremagic",
+    "version": "1.30",
+    "license": "MIT",
+    "licenseField": "MIT",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/cdgriffith/puremagic"
+    ],
+    "folder": "python/puremagic-1.30",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "pycparser",
+    "version": "3.12",
+    "license": "BSD-3-Clause",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/eliben/pycparser"
+    ],
+    "folder": "python/pycparser-3.12",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "pycryptodome",
+    "version": "3.24.1",
+    "license": "BSD, Public Domain",
+    "licenseField": "BSD, Public Domain",
+    "classifiers": [
+      "License :: OSI Approved :: BSD License",
+      "License :: Public Domain"
+    ],
+    "urls": [
+      "https://www.pycryptodome.org",
+      "https://github.com/Legrandin/pycryptodome/",
+      "https://www.pycryptodome.org/src/changelog"
+    ],
+    "folder": "python/pycryptodome-3.24.1",
+    "licenseFiles": [
+      "LICENSE.rst"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "pycryptodomex",
+    "version": "3.24.2",
+    "license": "BSD, Public Domain",
+    "licenseField": "BSD, Public Domain",
+    "classifiers": [
+      "License :: OSI Approved :: BSD License",
+      "License :: Public Domain"
+    ],
+    "urls": [
+      "https://www.pycryptodome.org",
+      "https://github.com/Legrandin/pycryptodome/",
+      "https://www.pycryptodome.org/src/changelog"
+    ],
+    "folder": "python/pycryptodomex-3.24.2",
+    "licenseFiles": [
+      "LICENSE.rst"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.1",
+    "license": "BSD-2-Clause",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://pygments.org",
+      "https://pygments.org/docs",
+      "https://github.com/pygments/pygments",
+      "https://github.com/pygments/pygments/issues",
+      "https://github.com/pygments/pygments/blob/master/CHANGES"
+    ],
+    "folder": "python/Pygments-2.21.1",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "pymp4",
+    "version": "1.4.0",
+    "license": "Apache-2.0",
+    "licenseField": "Apache-2.0",
+    "classifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "urls": [
+      "https://github.com/beardypig/pymp4"
+    ],
+    "folder": "python/pymp4-1.4.0",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "pywidevine",
+    "version": "1.9.0",
+    "license": "GPL-3.0-only",
+    "licenseField": "GPL-3.0-only",
+    "classifiers": [
+      "License :: OSI Approved :: GNU General Public License v3 (GPLv3)"
+    ],
+    "urls": [
+      "https://github.com/devine-dl/pywidevine/blob/master/CHANGELOG.md",
+      "https://github.com/devine-dl/pywidevine/discussions",
+      "https://github.com/devine-dl/pywidevine/issues",
+      "https://github.com/devine-dl/pywidevine"
+    ],
+    "folder": "python/pywidevine-1.9.0",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.5",
+    "license": "MIT",
+    "licenseField": "MIT",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://pyyaml.org/",
+      "https://github.com/yaml/pyyaml/issues",
+      "https://github.com/yaml/pyyaml/actions",
+      "https://pyyaml.org/wiki/PyYAMLDocumentation",
+      "http://lists.sourceforge.net/lists/listinfo/yaml-core",
+      "https://github.com/yaml/pyyaml"
+    ],
+    "folder": "python/PyYAML-6.0.5",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "license": "Apache-2.0",
+    "licenseField": "Apache-2.0",
+    "classifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "urls": [
+      "https://requests.readthedocs.io",
+      "https://github.com/psf/requests"
+    ],
+    "folder": "python/requests-2.34.2",
+    "licenseFiles": [
+      "licenses/LICENSE",
+      "licenses/NOTICE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "rich",
+    "version": "14.3.4",
+    "license": "MIT",
+    "licenseField": "MIT",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://rich.readthedocs.io/en/latest/",
+      "https://github.com/Textualize/rich"
+    ],
+    "folder": "python/rich-14.3.4",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "setuptools",
+    "version": "65.5.0",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/pypa/setuptools",
+      "https://setuptools.pypa.io/",
+      "https://setuptools.pypa.io/en/stable/history.html"
+    ],
+    "folder": "python/setuptools-65.5.0",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 虚拟环境基础工具（非应用直接调用）"
+  },
+  {
+    "name": "soupsieve",
+    "version": "4.1.6",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/facelessuser/soupsieve"
+    ],
+    "folder": "python/soupsieve-4.1.6",
+    "licenseFiles": [
+      "licenses/LICENSE.md"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "tabulate",
+    "version": "0.10.0",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/astanin/python-tabulate"
+    ],
+    "folder": "python/tabulate-0.10.0",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "tinytag",
+    "version": "2.3.4",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/tinytag/tinytag"
+    ],
+    "folder": "python/tinytag-2.3.4",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license": "PSF-2.0",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/python/typing_extensions/issues",
+      "https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+      "https://typing-extensions.readthedocs.io/",
+      "https://github.com/python/typing_extensions",
+      "https://github.com/python/typing/discussions"
+    ],
+    "folder": "python/typing_extensions-4.16.0",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "Unidecode",
+    "version": "1.4.0",
+    "license": "GPL（随包为 GPLv2 全文）",
+    "licenseField": "GPL",
+    "classifiers": [
+      "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)"
+    ],
+    "urls": [],
+    "folder": "python/Unidecode-1.4.0",
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.1",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+      "https://urllib3.readthedocs.io",
+      "https://github.com/urllib3/urllib3",
+      "https://github.com/urllib3/urllib3/issues",
+      "https://urllib3.readthedocs.io/en/latest/security.html"
+    ],
+    "folder": "python/urllib3-2.8.1",
+    "licenseFiles": [
+      "licenses/LICENSE.txt"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.9.6",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "urls": [
+      "https://github.com/jquast/wcwidth"
+    ],
+    "folder": "python/wcwidth-0.9.6",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "webencodings",
+    "version": "0.6.1",
+    "license": "BSD",
+    "licenseField": "",
+    "classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "urls": [
+      "https://github.com/CourtBouillon/webencodings/releases",
+      "https://github.com/CourtBouillon/webencodings",
+      "https://doc.courtbouillon.org/webencodings",
+      "https://opencollective.com/courtbouillon",
+      "https://github.com/CourtBouillon/webencodings/issues"
+    ],
+    "folder": "python/webencodings-0.6.1",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "websocket-client",
+    "version": "1.9.2",
+    "license": "Apache-2.0",
+    "licenseField": "Apache-2.0",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/websocket-client/websocket-client",
+      "https://websocket-client.readthedocs.io/",
+      "https://github.com/websocket-client/websocket-client/"
+    ],
+    "folder": "python/websocket-client-1.9.2",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  },
+  {
+    "name": "ytmusicapi",
+    "version": "1.12.5",
+    "license": "MIT",
+    "licenseField": "",
+    "classifiers": [],
+    "urls": [
+      "https://github.com/sigma67/ytmusicapi",
+      "https://ytmusicapi.readthedocs.io"
+    ],
+    "folder": "python/ytmusicapi-1.12.5",
+    "licenseFiles": [
+      "licenses/LICENSE"
+    ],
+    "role": "Python 依赖（.venv-musicdl，供 musicdl / Apple Music 流程使用）"
+  }
+]

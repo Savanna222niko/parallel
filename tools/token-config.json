@@ -1,0 +1,5 @@
+{
+  "teamId": "在这里填你的 Team ID（开发者账号页右上角，10位字母数字）",
+  "keyId": "在这里填 Key ID（创建 MusicKit 密钥后显示，10位）",
+  "keyFile": "AuthKey_你的KeyID.p8"
+}

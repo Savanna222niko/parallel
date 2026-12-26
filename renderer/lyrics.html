@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>parallel</title>
+<link rel="icon" href="../assets/icon.png">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; user-select:none; }
+html,body { height:100%; background:transparent; overflow:hidden;
+  font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+#pill {
+  position:absolute; inset:8px;
+  border-radius:26px;
+  background:rgba(12,12,18,.55);
+  backdrop-filter:blur(24px) saturate(1.6);
+  border:1px solid rgba(255,255,255,.14);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.25), 0 14px 40px rgba(0,0,0,.45);
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:6px; padding:14px 70px 14px 76px;
+  -webkit-app-region:drag;
+  transition:background .3s, border-color .3s;
+}
+body.locked #pill { background:rgba(12,12,18,.42); border-color:rgba(255,255,255,.08); }
+#cur-line {
+  font-size:26px; font-weight:750; color:#fff; text-align:center;
+  text-shadow:0 2px 16px rgba(0,0,0,.6), 0 0 30px rgba(125,211,252,.25);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%;
+  transition:opacity .25s;
+}
+#next-line {
+  font-size:14px; color:rgba(235,238,245,.45); text-align:center;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%;
+}
+#sub { font-size:11px; color:rgba(235,238,245,.35); }
+#ctrl {
+  position:absolute; right:52px; top:50%; transform:translateY(-50%);
+  display:flex; gap:4px; opacity:0; transition:opacity .25s;
+  -webkit-app-region:no-drag;
+}
+#pill:hover #ctrl { opacity:1; }
+
+/* always-visible top-right: lock + close */
+#sysbtns {
+  position:absolute; right:12px; top:9px;
+  display:flex; gap:3px; opacity:.55; transition:opacity .25s;
+  -webkit-app-region:no-drag; z-index:4;
+}
+#sysbtns:hover { opacity:1; }
+body.locked #sysbtns { opacity:.85; }
+.cb {
+  width:26px; height:26px; border:none; border-radius:50%;
+  background:rgba(255,255,255,.08); color:rgba(255,255,255,.8);
+  cursor:pointer; display:flex; align-items:center; justify-content:center;
+}
+.cb:hover { background:rgba(255,255,255,.18); color:#fff; }
+.cb svg { width:13px; height:13px; }
+#close:hover { background:rgba(232,17,35,.85); }
+#lock.on { background:rgba(125,211,252,.28); color:#dff4ff; }
+body.locked #lock { background:rgba(125,211,252,.55); color:#fff; }
+</style>
+</head>
+<body>
+<div id="pill">
+  <div id="cur-line">parallel 桌面歌词</div>
+  <div id="next-line">播放一首歌开始</div>
+  <div id="sub"></div>
+  <div id="ctrl">
+    <button class="cb" id="prev"></button>
+    <button class="cb" id="play"></button>
+    <button class="cb" id="next"></button>
+  </div>
+  <div id="sysbtns">
+    <button class="cb" id="lock"></button>
+    <button class="cb" id="close"></button>
+  </div>
+</div>
+<script src="icons.js"></script>
+<script src="lrc.js"></script>
+<script>
+'use strict';
+const $ = (s) => document.querySelector(s);
+$('#prev').innerHTML = ICONS.prev;
+$('#next').innerHTML = ICONS.next;
+$('#play').innerHTML = ICONS.play;
+$('#close').innerHTML = ICONS.close;
+$('#lock').innerHTML = ICONS.lock;
+$('#prev').addEventListener('click', () => window.api.sendCmd({ a: 'prev' }));
+$('#next').addEventListener('click', () => window.api.sendCmd({ a: 'next' }));
+$('#play').addEventListener('click', () => window.api.sendCmd({ a: 'toggle' }));
+$('#close').addEventListener('click', () => window.api.closeSelf());
+
+let locked = false;
+function setLock(v) {
+  locked = v;
+  document.body.classList.toggle('locked', v);
+  $('#lock').innerHTML = v ? ICONS.unlock : ICONS.lock;
+  window.api.lockLyrics(v);
+}
+$('#lock').addEventListener('click', () => setLock(!locked));
+window.api.onLyricsUnlock(() => setLock(false));
+
+let lines = [], curKey = '', curIdx = -2;
+window.api.onState((s) => {
+  $('#play').innerHTML = s.paused ? ICONS.play : ICONS.pause;
+  $('#sub').textContent = s.title + ' — ' + s.artist;
+  const key = s.title + '|' + s.artist;
+  if (key !== curKey) { curKey = key; lines = parseLrc(s.lrc); curIdx = -2; }
+  if (!lines.length) {
+    $('#cur-line').textContent = s.title;
+    $('#next-line').textContent = '暂无歌词 · 支持内嵌歌词与同名 .lrc 文件';
+    return;
+  }
+  const timed = lines.some(l => l.t >= 0);
+  if (!timed) {
+    $('#cur-line').textContent = lines[0].text;
+    $('#next-line').textContent = lines[1] ? lines[1].text : '';
+    return;
+  }
+  const i = lineAt(lines, s.time);
+  if (i !== curIdx) {
+    curIdx = i;
+    $('#cur-line').textContent = i >= 0 ? lines[i].text : (s.title);
+    $('#next-line').textContent = lines[i + 1] ? lines[i + 1].text : '';
+  }
+});
+</script>
+</body>
+</html>

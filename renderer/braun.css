@@ -1,0 +1,593 @@
+/* =========================================================================
+   parallel · BRAUN UI 主题层（加载于 style.css 之后，覆盖原液态玻璃皮肤）
+   设计稿：UI重做-Braun-整窗效果图 / 上下栏细节
+   纸面暖灰 #E7E4DD · 墨黑 #1B1C1E · 不锈钢拉丝 · 橙 LED #C63E14
+   ========================================================================= */
+
+:root {
+  --bz-paper: #E7E4DD;
+  --bz-panel: #EFECE5;
+  --bz-panel-hi: #F8F6F1;
+  --bz-panel-lo: #DCD8D0;
+  --bz-ink: #1B1C1E;
+  --bz-ink-2: #3A3B3D;
+  --bz-mut: #6E6B63;
+  --bz-dim: #8A877E;
+  --bz-line: rgba(20, 21, 23, .26);
+  --bz-line-soft: rgba(20, 21, 23, .14);
+  --bz-hi: rgba(255, 255, 255, .92);
+  --bz-orange: #C63E14;
+  --bz-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.16'/%3E%3C/svg%3E");
+
+  /* 重写 Liquid Glass 变量，让仍引用 var() 的旧规则自动落入 Braun 配色 */
+  --glass-bg: #EFECE5;
+  --glass-bg-strong: #F7F5F0;
+  --glass-border: rgba(20, 21, 23, .24);
+  --glass-highlight: rgba(255, 255, 255, .95);
+  --text: #1B1C1E;
+  --text-dim: rgba(27, 28, 30, .58);
+  --accent: #C63E14;
+  --radius: 3px;
+}
+
+:root[data-theme] { color-scheme: light; }
+:root[data-theme] body {
+  background: var(--bz-paper) !important;
+  color: var(--bz-ink) !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI", "Microsoft YaHei", sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+/* 隐藏液态玻璃时期的动态环境光/自定义背景层 */
+:root[data-theme] body .ambient,
+:root[data-theme] body #ambient-dim,
+:root[data-theme] body #custom-bg { display: none !important; }
+
+/* 文字 */
+:root[data-theme] body .muted { color: var(--bz-mut) !important; }
+:root[data-theme] body .view h1,
+:root[data-theme] body .view h2,
+:root[data-theme] body .view h3,
+:root[data-theme] body .view h4 { color: var(--bz-ink) !important; letter-spacing: .02em; }
+
+/* =========================================================================
+   顶栏 · 拉丝不锈钢面板
+   ========================================================================= */
+:root[data-theme] body #titlebar {
+  position: relative; z-index: 10;
+  width: 100% !important; max-width: 100% !important;
+  height: 88px !important; min-height: 88px !important; flex: none;
+  margin: 0 !important; padding: 0 14px 0 26px !important; gap: 0 !important;
+  border-radius: 0 !important;
+  display: flex !important; align-items: center !important;
+  container-type: normal !important;
+  background-image: var(--bz-noise), linear-gradient(180deg, #F4F2EC 0%, #EAE7E0 58%, #E2DFD7 100%) !important;
+  background-blend-mode: multiply, normal !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(20, 21, 23, .26) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95), inset 0 -1px 0 rgba(255, 255, 255, .55), 0 1px 3px rgba(0, 0, 0, .07) !important;
+  color: #191A1C !important;
+}
+:root[data-theme] body #titlebar .brand { display: flex; align-items: center; gap: 0; padding-right: 0; }
+:root[data-theme] body #titlebar .brand-dot {
+  width: 9px; height: 9px; border-radius: 50%; align-self: center;
+  background: radial-gradient(circle at 34% 30%, #F27A52, #C03A12 72%) !important;
+  box-shadow: 0 0 0 1px rgba(20, 21, 23, .22), inset 0 1px 0 rgba(255, 255, 255, .45), 0 1px 1px rgba(0, 0, 0, .15) !important;
+}
+:root[data-theme] body #titlebar .brand-name {
+  font-size: 14px; font-weight: 700; letter-spacing: .26em; margin-left: 11px; color: #191A1C !important;
+}
+:root[data-theme] body #titlebar .brand-sub {
+  font-size: 8.5px; font-weight: 700; letter-spacing: .34em; color: #807D74 !important;
+  margin-left: 9px; margin-top: 2px; align-self: center;
+}
+:root[data-theme] body #titlebar #nav {
+  position: relative; display: flex; align-items: center; height: 100%;
+  margin: 0 0 0 20px !important; padding: 0 0 0 20px !important; gap: 0 !important;
+  background: none !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  -webkit-app-region: no-drag;
+}
+:root[data-theme] body #titlebar #nav::before {
+  content: ""; position: absolute; left: 0; top: 50%; margin-top: -13px;
+  width: 1px; height: 26px; background: rgba(20, 21, 23, .18); box-shadow: 1px 0 0 rgba(255, 255, 255, .85);
+}
+:root[data-theme] body #titlebar .nav-btn {
+  position: relative; height: 100%; padding: 0 13px !important; border: 0 !important; border-radius: 0 !important;
+  background: transparent !important; box-shadow: none !important;
+  font-size: 11.5px !important; font-weight: 400; letter-spacing: .045em; color: #5A5851 !important;
+  transition: none !important; white-space: nowrap; cursor: pointer;
+}
+:root[data-theme] body #titlebar .nav-btn:hover { color: #141517 !important; }
+:root[data-theme] body #titlebar #nav .nav-btn.active { color: #141517 !important; font-weight: 600 !important; background: transparent !important; box-shadow: none !important; }
+:root[data-theme] body #titlebar #nav .nav-btn.active::after {
+  content: ""; position: absolute; left: 13px; right: 13px; top: 50%; margin-top: 11px;
+  height: 2px; background: #1B1C1E;
+}
+:root[data-theme] body #titlebar .tb-readout {
+  margin-left: auto; display: flex; align-items: baseline; gap: 7px; padding-right: 16px;
+  -webkit-app-region: no-drag;
+}
+:root[data-theme] body #titlebar .tb-lbl { font-size: 7.5px; font-weight: 700; letter-spacing: .22em; color: #8A877E; }
+:root[data-theme] body #titlebar .tb-readout b { font-size: 12px; font-weight: 600; letter-spacing: .02em; color: #2A2B2D; font-variant-numeric: tabular-nums; }
+:root[data-theme] body #titlebar .win-controls {
+  margin-left: 0 !important; gap: 0 !important; display: flex; align-items: center;
+  padding-left: 6px; border-left: 1px solid rgba(20, 21, 23, .16); box-shadow: inset 1px 0 0 rgba(255, 255, 255, .85);
+  height: 26px; -webkit-app-region: no-drag;
+}
+:root[data-theme] body #titlebar .win-controls button {
+  width: 44px; height: 30px; border: 0 !important; border-radius: 0 !important; background: transparent !important;
+  box-shadow: none !important; display: flex; align-items: center; justify-content: center;
+  color: #3A3A38 !important; font-size: 0 !important; padding: 0 !important;
+}
+:root[data-theme] body #titlebar .win-controls button svg { width: 11px; height: 11px; }
+:root[data-theme] body #titlebar .win-controls button:hover { background: rgba(20, 21, 23, .06) !important; }
+:root[data-theme] body #titlebar .win-controls button#win-close { color: #8E2E17 !important; }
+:root[data-theme] body #titlebar .win-controls button#win-close:hover { background: rgba(198, 62, 20, .12) !important; }
+/* 顶栏拖边手柄保留功能但隐藏视觉 */
+:root[data-theme] body .bar-grip,
+:root[data-theme] body .bar-hgrip { display: none !important; }
+
+/* =========================================================================
+   主视图区域 · 纸面
+   ========================================================================= */
+:root[data-theme] body .view {
+  color: var(--bz-ink);
+  background: transparent;
+}
+:root[data-theme] body #view-settings,
+:root[data-theme] body #view-list,
+:root[data-theme] body #view-artists,
+:root[data-theme] body #view-search,
+:root[data-theme] body #view-import,
+:root[data-theme] body #view-apple,
+:root[data-theme] body #view-personal,
+:root[data-theme] body #view-video { padding: 18px 26px 18px !important; }
+
+/* Cover Flow：整块深色舞台（设计稿中的暗室聚光背板） */
+:root[data-theme] body #view-flow {
+  background:
+    radial-gradient(62% 74% at 50% 46%, rgba(214, 214, 216, .96) 0%, rgba(168, 168, 172, .82) 22%, rgba(92, 92, 98, .62) 48%, rgba(32, 33, 37, .35) 76%, rgba(11, 12, 14, 0) 100%),
+    #0B0C0E !important;
+  border-top: 1px solid rgba(20, 21, 23, .35);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), inset 0 0 60px rgba(0, 0, 0, .35);
+}
+/* 收藏馆（机械档案）：同样给一块深色仪器台底，避免深色零件落在纸面上 */
+:root[data-theme] body #view-collection {
+  background:
+    radial-gradient(64% 76% at 50% 46%, #3A3B41 0%, #24252A 46%, #16171A 78%, #101114 100%) !important;
+  border-top: 1px solid rgba(20, 21, 23, .35);
+}
+
+/* =========================================================================
+   通用零件 · Liquid Glass → Braun 纸面金属键
+   ========================================================================= */
+:root[data-theme] body .glass-card {
+  background: linear-gradient(180deg, #F7F5F0 0%, #ECE9E1 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .24) !important;
+  border-radius: 3px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95), 0 1px 2px rgba(0, 0, 0, .10) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  color: var(--bz-ink) !important;
+}
+:root[data-theme] body .glass-pill {
+  background: linear-gradient(180deg, #F6F4EE 0%, #E5E2DA 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .24) !important;
+  border-radius: 3px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 1px 1px rgba(0, 0, 0, .08) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  color: var(--bz-ink) !important;
+}
+:root[data-theme] body .glass-btn {
+  background: linear-gradient(180deg, #FAF8F3 0%, #EBE8E0 48%, #DFDBD2 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .28) !important;
+  border-radius: 2px !important;
+  color: #222326 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .98), inset 0 -1px 0 rgba(0, 0, 0, .05), 0 1px 2px rgba(0, 0, 0, .10) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  font-weight: 500;
+  letter-spacing: .02em;
+}
+:root[data-theme] body .glass-btn:hover { filter: brightness(1.025); border-color: rgba(20, 21, 23, .42) !important; }
+:root[data-theme] body .glass-btn:active { background: linear-gradient(180deg, #E2DFD7 0%, #D6D2C9 100%) !important; }
+:root[data-theme] body .glass-btn.primary {
+  background: linear-gradient(180deg, #3A3B3E 0%, #212224 52%, #141517 100%) !important;
+  border-color: #111214 !important; color: #F7F5F0 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 2px 4px rgba(0, 0, 0, .26) !important;
+}
+:root[data-theme] body .glass-btn.danger {
+  background: linear-gradient(180deg, #F8F1EC 0%, #EADCD4 100%) !important;
+  border-color: rgba(142, 46, 23, .45) !important; color: #8E2E17 !important;
+}
+:root[data-theme] body .glass-input,
+:root[data-theme] body textarea,
+:root[data-theme] body input[type="text"],
+:root[data-theme] body input[type="search"] {
+  background: #FBF9F4 !important;
+  border: 1px solid rgba(20, 21, 23, .30) !important;
+  border-radius: 2px !important;
+  color: var(--bz-ink) !important;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, .10) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+}
+:root[data-theme] body ::placeholder { color: #9A968C !important; }
+:root[data-theme] body input[type="range"] { accent-color: #1B1C1E; }
+:root[data-theme] body input[type="checkbox"] { accent-color: #1B1C1E; }
+
+/* 选中态芯片 / 色块：蓝 → 墨黑 */
+:root[data-theme] body .theme-chip.active,
+:root[data-theme] body .theme-chip.on {
+  background: linear-gradient(180deg, #3A3B3E 0%, #212224 52%, #141517 100%) !important;
+  border-color: #111214 !important; color: #F7F5F0 !important; font-weight: 600;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 1px 2px rgba(0, 0, 0, .22) !important;
+}
+:root[data-theme] body .swatch.active,
+:root[data-theme] body .swatch:focus-visible {
+  border-color: #fff !important;
+  box-shadow: 0 0 0 2px #1B1C1E, 0 2px 6px rgba(0, 0, 0, .22) !important;
+}
+:root[data-theme] body .swatch.follow.active { background: linear-gradient(180deg, #3A3B3E, #141517) !important; color: #F7F5F0 !important; }
+
+/* 弹层：EQ / 属性 / 删除 / 新建专辑 / toast */
+:root[data-theme] body #eq-pop,
+:root[data-theme] body #props-overlay .glass-card,
+:root[data-theme] body #del-overlay .glass-card,
+:root[data-theme] body #newalbum-overlay .glass-card {
+  background: linear-gradient(180deg, #Faf8f3 0%, #EFECE5 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .30) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255, 255, 255, .95) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  color: var(--bz-ink) !important;
+}
+:root[data-theme] body #eq-pop { color: var(--bz-ink) !important; }
+:root[data-theme] body #eq-pop-head, :root[data-theme] body .eq-pop-head { color: var(--bz-ink) !important; border-color: rgba(20, 21, 23, .14) !important; }
+:root[data-theme] body #toast {
+  background: linear-gradient(180deg, #3A3B3E 0%, #212224 52%, #141517 100%) !important;
+  color: #F7F5F0 !important; border: 1px solid #111214 !important; border-radius: 2px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .3) !important; backdrop-filter: none !important;
+}
+:root[data-theme] body #eq-overlay, :root[data-theme] body .modal-overlay { background: rgba(20, 21, 23, .45) !important; }
+
+/* 各视图内的工具按钮 / 搜索框 / 头部 */
+:root[data-theme] body .flow-pop {
+  color: var(--bz-ink) !important;
+}
+
+:root[data-theme] body .flow-pop {
+  background: linear-gradient(180deg, #F7F5F0 0%, #ECE9E1 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .28) !important; border-radius: 3px !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .35) !important; backdrop-filter: none !important;
+}
+:root[data-theme] body .flow-pop button { color: var(--bz-ink) !important; }
+:root[data-theme] body .flow-tool {
+  background: linear-gradient(180deg, #FAF8F3 0%, #EBE8E0 48%, #DFDBD2 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .28) !important; border-radius: 2px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .98), 0 1px 2px rgba(0, 0, 0, .10) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  font-weight: 500;
+}
+:root[data-theme] body .flow-tool:hover { border-color: rgba(20, 21, 23, .45) !important; }
+:root[data-theme] body .flow-search-box {
+  background: linear-gradient(180deg, #FAF8F3 0%, #EBE8E0 48%, #DFDBD2 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .28) !important; border-radius: 2px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .98), 0 1px 2px rgba(0, 0, 0, .10) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+}
+:root[data-theme] body .flow-search-box.no-match { border-color: rgba(170, 36, 30, .75) !important; }
+:root[data-theme] body .flow-search-box input { color: var(--bz-ink) !important; }
+:root[data-theme] body .flow-search-box input::placeholder { color: rgba(20, 21, 23, .45) !important; }
+:root[data-theme] body .flow-search-clear {
+  background: rgba(20, 21, 23, .08) !important; color: var(--bz-ink) !important;
+}
+:root[data-theme] body .flow-search-clear:hover { background: rgba(20, 21, 23, .18) !important; }
+
+/* 专辑墙右上角常驻工具条：和顶栏同一种纸面面板，灰色描边 + 轻微投影 */
+:root[data-theme] body #view-albums.wall-mode .list-head {
+  background: linear-gradient(180deg, rgba(247, 245, 240, .94) 0%, rgba(234, 231, 224, .94) 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .28) !important;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, .26), inset 0 1px 0 rgba(255, 255, 255, .92) !important;
+  backdrop-filter: blur(12px) !important; -webkit-backdrop-filter: blur(12px) !important;
+}
+:root[data-theme] body #view-albums.wall-mode .list-head .glass-btn {
+  background: linear-gradient(180deg, #FAF8F3 0%, #EBE8E0 48%, #DFDBD2 100%) !important;
+  border: 1px solid rgba(20, 21, 23, .28) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .98), 0 1px 2px rgba(0, 0, 0, .10) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+}
+
+/* 列表 / 表格：白卡 → 纸面板 + 墨线分隔 */
+:root[data-theme] body .list-head,
+:root[data-theme] body .list-rows,
+:root[data-theme] body .list-row,
+:root[data-theme] body .track-row,
+:root[data-theme] body .am-row,
+:root[data-theme] body .import-card,
+:root[data-theme] body .personal-card,
+:root[data-theme] body .settings-card { color: var(--bz-ink); }
+:root[data-theme] body .list-row:hover,
+:root[data-theme] body .track-row:hover,
+:root[data-theme] body .am-row:hover { background: rgba(20, 21, 23, .05) !important; }
+:root[data-theme] body .list-row .meta,
+:root[data-theme] body .list-row .sub { color: var(--bz-mut) !important; }
+
+/* =========================================================================
+   底栏 · Braun 播放控制面板（155px，拉丝不锈钢 + 仪表）
+   ========================================================================= */
+:root[data-theme] body #player {
+  position: relative; z-index: 20; flex: none;
+  width: 100% !important; max-width: 100% !important;
+  height: 155px !important; min-height: 155px !important;
+  margin: 0 !important; padding: 26px 26px 0 !important;
+  border-radius: 0 !important;
+  display: flex !important; align-items: flex-start !important; gap: 0 !important;
+  container-type: normal !important;
+  background-image: var(--bz-noise), linear-gradient(180deg, #EFECE5 0%, #E6E3DB 46%, #DCD8D0 100%) !important;
+  background-blend-mode: multiply, normal !important;
+  border: 0 !important;
+  border-top: 1px solid rgba(20, 21, 23, .30) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), inset 0 2px 0 rgba(255, 255, 255, .35), 0 -2px 6px rgba(0, 0, 0, .06) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  color: var(--bz-ink) !important;
+}
+
+/* --- 左：曲目信息 --- */
+:root[data-theme] body #player .p-track {
+  display: flex; align-items: center; width: 396px !important; flex: none;
+  padding-top: 2px; min-width: 0; margin: 0; gap: 0 !important;
+}
+:root[data-theme] body #player .p-info { margin-left: 0 !important; min-width: 0; flex: 1 1 auto; }
+:root[data-theme] body #player #p-title {
+  font-size: 14.5px !important; font-weight: 600 !important; letter-spacing: -.002em; color: #151618 !important;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 310px; line-height: 1.3;
+}
+:root[data-theme] body #player #p-artist {
+  font-size: 11.5px !important; color: #5C5A53 !important; margin-top: 4px; letter-spacing: .01em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+:root[data-theme] body #player #p-album {
+  display: block; font-size: 7.5px !important; font-weight: 700 !important; letter-spacing: .2em !important;
+  color: #8B877D !important; margin-top: 7px; text-transform: uppercase;
+  background: none !important; border: 0 !important; box-shadow: none !important; backdrop-filter: none !important;
+  padding: 0 !important; text-align: left; cursor: pointer; border-radius: 0 !important;
+  max-width: 310px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+:root[data-theme] body #player #p-album:hover { color: #4E4C46 !important; }
+:root[data-theme] body #player .p-queue { display: none !important; }
+
+/* --- 中：机械按键 --- */
+:root[data-theme] body #player .p-center {
+  position: absolute; left: 50%; top: 20px; transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 0 !important;
+  width: auto; margin: 0; padding: 0;
+}
+:root[data-theme] body #player .p-buttons {
+  display: flex; align-items: flex-end; gap: 10px !important; height: 64px;
+}
+:root[data-theme] body #player .p-buttons .key {
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 64px; gap: 7px;
+}
+:root[data-theme] body #player .p-btn {
+  position: relative; width: 42px !important; height: 32px !important; border-radius: 2px !important;
+  border: 1px solid rgba(20, 21, 23, .28) !important;
+  background: linear-gradient(180deg, #FAF8F3 0%, #EBE8E0 48%, #DFDBD2 100%) !important;
+  display: flex; align-items: center; justify-content: center; color: #222326 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .98), inset 0 -1px 0 rgba(0, 0, 0, .05), 0 1px 2px rgba(0, 0, 0, .10) !important;
+  padding: 0 !important; font-size: 9px !important; opacity: 1 !important; backdrop-filter: none !important;
+  cursor: pointer;
+}
+:root[data-theme] body #player .p-btn:hover { filter: brightness(1.03); border-color: rgba(20, 21, 23, .45) !important; }
+:root[data-theme] body #player .p-btn:active { background: linear-gradient(180deg, #DEDAD2 0%, #D2CEC5 100%) !important; }
+:root[data-theme] body #player .p-btn svg { width: 15px !important; height: 15px !important; }
+:root[data-theme] body #player .p-btn.small { width: 36px !important; height: 30px !important; border-color: rgba(20, 21, 23, .22) !important; color: #46453F !important; }
+:root[data-theme] body #player .p-btn.small svg { width: 13px !important; height: 13px !important; }
+:root[data-theme] body #player .p-btn.play {
+  width: 58px !important; height: 40px !important; border-color: #111214 !important;
+  background: linear-gradient(180deg, #3A3B3E 0%, #212224 52%, #141517 100%) !important;
+  color: #F7F5F0 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 2px 4px rgba(0, 0, 0, .26) !important;
+}
+:root[data-theme] body #player .p-btn.play svg { width: 16px !important; height: 16px !important; margin-left: 1px; }
+:root[data-theme] body #player .p-btn.on { color: var(--bz-orange) !important; }
+:root[data-theme] body #player .kl {
+  font-size: 6.5px !important; font-weight: 700; letter-spacing: .22em; color: #8A877E !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .7); line-height: 1;
+}
+
+/* --- 右：仪表组 LEVEL / VOL / CTRL --- */
+:root[data-theme] body #player .p-right {
+  display: flex !important; align-items: flex-start; margin-left: auto !important;
+  width: auto !important; gap: 0 !important; height: 66px;
+}
+:root[data-theme] body #player #p-wheel-slot { display: none !important; }
+:root[data-theme] body #player .p-meter {
+  order: 1; display: flex !important; flex-direction: row !important; align-items: flex-start;
+  width: auto !important; gap: 0 !important; min-width: 0; flex: none;
+}
+:root[data-theme] body #player .bz-unit {
+  display: flex; flex-direction: column; justify-content: flex-start; padding: 0 20px; position: relative;
+}
+:root[data-theme] body #player .bz-unit.bz-level { padding-left: 0; }
+:root[data-theme] body #player .bz-unit + .bz-unit { border-left: 1px solid rgba(20, 21, 23, .14); box-shadow: -1px 0 0 rgba(255, 255, 255, .8); }
+:root[data-theme] body #player .bz-lbl {
+  font-size: 7.5px !important; font-weight: 700; letter-spacing: .24em; color: #807D74 !important; line-height: 1;
+}
+:root[data-theme] body #player .bz-body {
+  margin-top: 9px; min-height: 26px; display: flex; align-items: center; height: 44px;
+}
+:root[data-theme] body #player #p-spec {
+  width: 124px !important; height: 28px !important; flex: none; display: block;
+  opacity: 1 !important; pointer-events: none;
+}
+:root[data-theme] body #player .vol-line {
+  display: flex !important; align-items: center; width: auto !important; margin: 0 !important; gap: 0 !important; flex: none;
+}
+:root[data-theme] body #player .p-deck-zone {
+  order: 2; position: static !important; display: flex !important; flex-direction: column; justify-content: flex-start;
+  padding: 0 0 0 20px !important; margin: 0 !important; border: 0; width: auto !important; height: 66px;
+  border-left: 1px solid rgba(20, 21, 23, .14); box-shadow: -1px 0 0 rgba(255, 255, 255, .8);
+}
+:root[data-theme] body #player .p-mini-tools {
+  display: flex !important; gap: 7px !important; margin-top: 9px; align-items: center; justify-content: flex-start !important;
+}
+:root[data-theme] body #player .p-mini-tools .p-btn.small {
+  width: 26px !important; height: 26px !important; border-radius: 2px !important;
+  border: 1px solid rgba(20, 21, 23, .24) !important;
+  background: linear-gradient(180deg, #F6F4EE, #E5E2DA) !important;
+  color: #4A4944 !important; opacity: 1 !important; font-size: 8px !important; font-weight: 700; letter-spacing: .02em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 1px 1px rgba(0, 0, 0, .08) !important;
+}
+:root[data-theme] body #player .p-mini-tools .p-btn.small svg { width: 12px !important; height: 12px !important; }
+:root[data-theme] body #player .p-mini-tools .p-btn.small:hover { background: linear-gradient(180deg, #FAF8F3, #EBE8E0) !important; opacity: 1 !important; }
+:root[data-theme] body #player .p-mini-tools .p-btn.small.on {
+  background: linear-gradient(180deg, #28292B, #17181A) !important; border-color: #131416 !important; color: #F4F2EC !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14) !important;
+}
+
+/* --- 底部进度尺 --- */
+:root[data-theme] body #player .p-progress {
+  position: absolute; left: 26px; right: 26px; bottom: 20px;
+  height: 14px; display: flex; align-items: center; gap: 12px; width: auto; margin: 0; padding: 0;
+}
+:root[data-theme] body #player .p-progress span,
+:root[data-theme] body #player #p-cur,
+:root[data-theme] body #player #p-dur {
+  font-size: 8.5px !important; font-weight: 600; letter-spacing: .14em; color: #6E6B63 !important;
+  font-variant-numeric: tabular-nums; width: 38px !important; flex: none; text-align: left;
+}
+:root[data-theme] body #player #p-dur { text-align: right; color: #8A877E !important; }
+:root[data-theme] body #player #seek {
+  position: relative; flex: 1 1 auto; height: 14px !important; background: none !important;
+  border: 0 !important; border-radius: 0 !important; box-shadow: none !important; overflow: visible !important;
+}
+:root[data-theme] body #player #seek::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 1px; height: 1px; background: rgba(20, 21, 23, .22);
+}
+:root[data-theme] body #player #seek::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 5px;
+  background-image:
+    linear-gradient(90deg, rgba(20, 21, 23, .46) 0 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 21, 23, .26) 0 1px, transparent 1px);
+  background-size: calc(100% / 18) 5px, calc(100% / 108) 3px;
+  background-repeat: repeat-x;
+  background-position: 0 100%, 0 100%;
+}
+:root[data-theme] body #player #seek-fill {
+  position: absolute; left: 0; top: 1px; height: 1px !important; width: 0%;
+  background: #1B1C1E !important; border-radius: 0 !important; box-shadow: none !important;
+}
+:root[data-theme] body #player #seek-dot {
+  position: absolute; top: 50%; left: 0%; width: 7px !important; height: 7px !important;
+  border-radius: 0 !important; background: #1B1C1E !important;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 2px rgba(239, 236, 229, .9) !important; z-index: 2;
+}
+:root[data-theme] body #player #seek-dot::after {
+  content: ""; position: absolute; left: 2px; top: 2px; width: 3px; height: 3px; background: var(--bz-orange);
+}
+
+/* 播放栏上的“展开播放界面 / 小窗 / 歌词”浮动按钮若仍在别处，保持隐形不出戏 */
+:root[data-theme] body .p-album-nav { filter: saturate(.5); }
+/* 强杀旧主题在拉丝面板上叠加的条纹/光膜伪元素 */
+:root[data-theme] body #player::before,
+:root[data-theme] body #player::after,
+:root[data-theme] body #titlebar::before,
+:root[data-theme] body #titlebar::after { content: none !important; display: none !important; }
+/* 播放栏/顶栏背景最终裁定（压过 :root[data-theme="metal"] body #player 的 !important） */
+:root[data-theme] body #player#player {
+  background-color: transparent !important;
+  background-image: var(--bz-noise), linear-gradient(180deg, #EFECE5 0%, #E6E3DB 46%, #DCD8D0 100%) !important;
+  background-blend-mode: multiply, normal !important;
+  overflow: hidden;
+}
+:root[data-theme] body #titlebar#titlebar {
+  background-color: transparent !important;
+  background-image: var(--bz-noise), linear-gradient(180deg, #F4F2EC 0%, #EAE7E0 58%, #E2DFD7 100%) !important;
+  background-blend-mode: multiply, normal !important;
+}
+/* 底栏进度尺上方的细分隔线（设计稿 sep） */
+:root[data-theme] body #player .p-progress::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -19px; height: 1px;
+  background: rgba(20, 21, 23, .12); box-shadow: 0 1px 0 rgba(255, 255, 255, .75);
+}
+/* 收藏馆（深色仪器台）：标题/眉标保持浅色 */
+:root[data-theme] body #view-collection h2 { color: #ECE9E2 !important; }
+:root[data-theme] body #view-collection .cl-eyebrow { color: rgba(236, 233, 226, .55) !important; }
+:root[data-theme] body #view-collection .collection-head-meta { color: rgba(236, 233, 226, .62) !important; }
+/* ================= 沉浸模式（纯合成层动画：只动 transform / opacity，不改布局、不重绘拉丝纹理） ================= */
+:root[data-theme] body #titlebar,
+:root[data-theme] body #player {
+  position: relative; z-index: 6;
+  will-change: transform;
+  transition: transform .42s cubic-bezier(.22,.82,.24,1);
+}
+:root[data-theme] body #view-flow #flow-stage {
+  transition: transform .42s cubic-bezier(.22,.82,.24,1);
+  transform-origin: 50% 50%;
+}
+/* 整窗暗场底：与封面流聚光同款渐变，盖住上下栏滑走后空出的纸面区域 */
+:root[data-theme] body.immersive::before {
+  content: ''; position: fixed; inset: 0; z-index: 1; pointer-events: none;
+  /* 与 #view-flow 的聚光 (62% 74% at 50% 46%) 同椭圆、同中心，只是画布铺满整窗 → 与其边界无缝衔接 */
+  background:
+    radial-gradient(62vw calc(0.74 * (100vh - 243px)) at 50% calc(88px + 0.46 * (100vh - 243px)), rgba(214, 214, 216, .96) 0%, rgba(168, 168, 172, .82) 22%, rgba(92, 92, 98, .62) 48%, rgba(32, 33, 37, .35) 76%, rgba(11, 12, 14, 0) 100%),
+    #0B0C0E;
+  opacity: 0; transition: opacity .24s ease-out;
+}
+:root[data-theme] body.immersive:not(.immersive-peek)::before { opacity: 1; }
+:root[data-theme] body.immersive:not(.immersive-peek) #titlebar {
+  transform: translateY(-101%);
+  pointer-events: none;
+}
+:root[data-theme] body.immersive:not(.immersive-peek) #player {
+  transform: translateY(101%);
+  pointer-events: none;
+}
+/* 封面流舞台等比例略微放大（封面本就居中，无需位移） */
+:root[data-theme] body.immersive:not(.immersive-peek) #view-flow #flow-stage {
+  transform: scale(1.075);
+}
+/* 沉浸时封面流自身的边框/内阴影融进暗场 */
+:root[data-theme] body.immersive:not(.immersive-peek) #view-flow {
+  border-top-color: transparent !important;
+  box-shadow: none !important;
+}
+/* 顶栏右上角的隐蔽入口：低对比透明度，悬停才显形 */
+:root[data-theme] body #titlebar .tb-ghost {
+  width: 30px; height: 30px; margin: 0 0 0 4px; padding: 0; border: 0; border-radius: 2px;
+  background: transparent; color: #3A3A38; opacity: .30; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  -webkit-app-region: no-drag; transition: opacity .18s ease, background .18s ease, color .18s ease;
+}
+:root[data-theme] body #titlebar .tb-ghost svg { width: 12px; height: 12px; display: block; }
+:root[data-theme] body #titlebar .tb-ghost:hover { opacity: 1; background: rgba(20,21,23,.08); }
+:root[data-theme] body #titlebar .tb-ghost.on { opacity: .85; color: #C63E14; }
+/* 沉浸时的封面流黑边由 style.css 的沉浸黑框规则接管，这里不再强制淡出 */
+/* ============ 内联筛选（取代已移除的独立搜索页） ============ */
+.inline-filter{display:inline-flex;align-items:center;gap:8px;margin-left:12px}
+.inline-filter.hidden{display:none}
+.inline-filter-input{width:210px;height:30px;padding:0 14px;border-radius:999px;font-size:12.5px;letter-spacing:.02em}
+.inline-filter-input:focus{outline:none}
+@media (max-width:960px){.inline-filter-input{width:150px}}
+
+/* ============ 播放栏高度可调（Braun 皮肤下恢复拖拽） ============ */
+:root[data-theme] body #player {
+  height: clamp(128px, var(--bar-h, 155px), 230px) !important;
+  min-height: 128px !important; max-height: 230px !important;
+  /* 主控制行在「进度尺以上」的可视区域里垂直居中：155px 时仍是原来的 26px，拉高/压矮自动均分上下留白 */
+  --bz-top: calc((clamp(128px, var(--bar-h, 155px), 230px) - 36px - 66px) / 2);
+  padding-top: var(--bz-top) !important;
+}
+:root[data-theme] body #player .p-center {
+  top: calc(var(--bz-top) - 5.5px) !important;
+}
+:root[data-theme] body #player .p-progress {
+  bottom: 20px !important;
+}
+:root[data-theme] body #player .bar-hgrip {
+  display: block !important; top: -5px; height: 10px;
+}
+:root[data-theme] body #player .bar-hgrip::after { background: rgba(20, 21, 23, .55); }
+:root[data-theme] body #player:hover .bar-hgrip { opacity: 1; }
+:root[data-theme] body #player .bar-hgrip:hover::after,
+:root[data-theme] body #player .bar-hgrip:active::after { opacity: 1; }

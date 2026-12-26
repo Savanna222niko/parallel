@@ -1,0 +1,1385 @@
+{
+  "generatedAt": "2026-12-25T11:22:02.937Z",
+  "schemaVersion": "0.1.0",
+  "phase": "phase-1-material-collection",
+  "albumKey": {
+    "artist": "周杰伦",
+    "album": "七里香"
+  },
+  "release": {
+    "mbid": "bf546753-256b-43cb-9310-e78d5b341075",
+    "groupId": "f13d05fa-0e8d-3731-be94-2ca5cfaf5dc0",
+    "title": "七里香",
+    "artist": "周杰倫",
+    "date": "2004-08-03",
+    "year": "2004",
+    "country": "TW",
+    "status": "Official",
+    "barcode": "4716331042928",
+    "catalogNumber": "AFD0429 B101007",
+    "labels": [
+      {
+        "name": "Alfa Music",
+        "catalogNumber": "AFD0429 B101007"
+      }
+    ],
+    "format": "CD + VCD",
+    "media": [
+      {
+        "position": 1,
+        "format": "CD",
+        "name": "",
+        "trackCount": 10,
+        "discCount": 0
+      },
+      {
+        "position": 2,
+        "format": "VCD",
+        "name": "",
+        "trackCount": 2,
+        "discCount": 0
+      }
+    ],
+    "discCount": 2,
+    "trackCount": 10,
+    "packaging": "",
+    "source": "musicbrainz",
+    "sourceUrl": "https://musicbrainz.org/release/bf546753-256b-43cb-9310-e78d5b341075"
+  },
+  "match": {
+    "status": "probable-release",
+    "confidence": "high",
+    "score": 100,
+    "evidence": [
+      "发行标题精确匹配",
+      "艺人精确匹配（简繁归一）",
+      "发行年份 2004",
+      "地区 TW",
+      "载体 CD + VCD",
+      "MusicBrainz 官方发行",
+      "目录号匹配 AFD0429 B101007",
+      "条码匹配 4716331042928",
+      "碟数 2"
+    ],
+    "method": "musicbrainz-release-ranking",
+    "hints": {
+      "year": 2004,
+      "country": "TW",
+      "format": "CD",
+      "catalogNumber": "AFD0429 B101007",
+      "barcode": "4716331042928",
+      "discCount": 2
+    },
+    "alternatives": [
+      {
+        "mbid": "bf546753-256b-43cb-9310-e78d5b341075",
+        "title": "七里香",
+        "date": "2004-08-03",
+        "country": "TW",
+        "format": "CD + VCD",
+        "discCount": 2,
+        "status": "Official",
+        "barcode": "4716331042928",
+        "catalogNumber": "AFD0429 B101007",
+        "score": 100,
+        "confidence": "high",
+        "evidence": [
+          "发行标题精确匹配",
+          "艺人精确匹配（简繁归一）",
+          "发行年份 2004",
+          "地区 TW",
+          "载体 CD + VCD",
+          "MusicBrainz 官方发行",
+          "目录号匹配 AFD0429 B101007",
+          "条码匹配 4716331042928",
+          "碟数 2"
+        ]
+      },
+      {
+        "mbid": "34834c20-28cd-4087-91fb-fa365d87dee0",
+        "title": "七里香",
+        "date": "2004",
+        "country": "CN",
+        "format": "CD",
+        "discCount": 1,
+        "status": "Official",
+        "barcode": "9787799415932",
+        "catalogNumber": "",
+        "score": 63,
+        "confidence": "low",
+        "evidence": [
+          "发行标题精确匹配",
+          "艺人精确匹配（简繁归一）",
+          "发行年份 2004",
+          "载体 CD",
+          "MusicBrainz 官方发行"
+        ]
+      },
+      {
+        "mbid": "5b602dc4-29d3-3859-9791-865200e14304",
+        "title": "七里香",
+        "date": "2004",
+        "country": "CN",
+        "format": "CD",
+        "discCount": 1,
+        "status": "Official",
+        "barcode": "9787799416533",
+        "catalogNumber": "",
+        "score": 63,
+        "confidence": "low",
+        "evidence": [
+          "发行标题精确匹配",
+          "艺人精确匹配（简繁归一）",
+          "发行年份 2004",
+          "载体 CD",
+          "MusicBrainz 官方发行"
+        ]
+      },
+      {
+        "mbid": "98929127-6c4c-38d2-991c-720c69b91231",
+        "title": "七里香",
+        "date": "2008",
+        "country": "TW",
+        "format": "CD + DVD",
+        "discCount": 2,
+        "status": "Official",
+        "barcode": "886971811124",
+        "catalogNumber": "111A07-12 88697181112",
+        "score": 61,
+        "confidence": "low",
+        "evidence": [
+          "发行标题精确匹配",
+          "艺人精确匹配（简繁归一）",
+          "地区 TW",
+          "载体 CD + DVD",
+          "MusicBrainz 官方发行",
+          "碟数 2"
+        ]
+      },
+      {
+        "mbid": "87ac7a72-0842-3d54-a138-418db6f1f13a",
+        "title": "七里香",
+        "date": "2008-01-23",
+        "country": "JP",
+        "format": "CD + DVD",
+        "discCount": 2,
+        "status": "Official",
+        "barcode": "4547366035711",
+        "catalogNumber": "SICP-1684 / SICP-1685",
+        "score": 51,
+        "confidence": "low",
+        "evidence": [
+          "发行标题精确匹配",
+          "艺人精确匹配（简繁归一）",
+          "载体 CD + DVD",
+          "MusicBrainz 官方发行",
+          "碟数 2"
+        ]
+      },
+      {
+        "mbid": "ee8447d5-660d-4091-b09f-2b1556890f9f",
+        "title": "七里香",
+        "date": "2026-03-25",
+        "country": "JP",
+        "format": "SHM-CD + DVD",
+        "discCount": 2,
+        "status": "Official",
+        "barcode": "4988031858356",
+        "catalogNumber": "UICY-16408",
+        "score": 51,
+        "confidence": "low",
+        "evidence": [
+          "发行标题精确匹配",
+          "艺人精确匹配（简繁归一）",
+          "载体 SHM-CD + DVD",
+          "MusicBrainz 官方发行",
+          "碟数 2"
+        ]
+      },
+      {
+        "mbid": "8fa9d9e2-3bb9-46e0-a07c-10a91a8d899e",
+        "title": "七里香",
+        "date": "2020-11-06",
+        "country": "TW",
+        "format": "12\" Vinyl",
+        "discCount": 1,
+        "status": "Official",
+        "barcode": "0194397682816",
+        "catalogNumber": "111A07 / 76828",
+        "score": 50,
+        "confidence": "low",
+        "evidence": [
+          "发行标题精确匹配",
+          "艺人精确匹配（简繁归一）",
+          "地区 TW",
+          "MusicBrainz 官方发行"
+        ]
+      },
+      {
+        "mbid": "08eed5d1-9f84-4fb7-b11c-380b9407a778",
+        "title": "七里香 Common Jasmine Orange",
+        "date": "2004-08-03",
+        "country": "",
+        "format": "CD",
+        "discCount": 1,
+        "status": "Pseudo-Release",
+        "barcode": "",
+        "catalogNumber": "",
+        "score": 19,
+        "confidence": "low",
+        "evidence": [
+          "发行标题包含专辑名",
+          "发行年份 2004",
+          "载体 CD",
+          "伪发行（非实体版本）扣分"
+        ]
+      }
+    ],
+    "note": "高置信度匹配：标题/艺人/年份/地区/载体/目录号/条码等多项一致；最终仍可由人工指定其他 release mbid"
+  },
+  "providerLog": {
+    "cover-art-archive": {
+      "provider": "cover-art-archive",
+      "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+      "status": "ok-via-probe",
+      "via": "caa-type-probe",
+      "imagesFound": [
+        {
+          "id": "bf546753-256b-43cb-9310-e78d5b341075:front",
+          "slot": "front",
+          "types": [
+            "front"
+          ],
+          "url": "https://coverartarchive.org/release/bf546753-256b-43cb-9310-e78d5b341075/front-1200",
+          "discoveredVia": "caa-type-probe"
+        }
+      ],
+      "downloaded": [
+        {
+          "assetId": "front-0f09c8ed451e",
+          "slot": "front",
+          "bytes": 202541,
+          "width": 1200,
+          "height": 1200,
+          "via": "wsrv-proxy"
+        }
+      ],
+      "failed": [],
+      "note": "CAA 索引接口不可直连（timeout after 12000ms）；改用类型端点探测，仅能判断 front/back/booklet/medium/tray/spine 是否存在"
+    },
+    "discogs": {
+      "provider": "discogs",
+      "status": "skipped",
+      "reason": "未配置 DISCOGS_TOKEN；Discogs 仅作为可选补充源",
+      "release": null,
+      "images": []
+    },
+    "public-web": {
+      "provider": "public-web",
+      "status": "ok",
+      "downloaded": [
+        {
+          "id": "thryft-front",
+          "assetId": "front-8dbc0a3f6f04",
+          "slot": "front",
+          "page": null,
+          "title": "Thryft 商品實拍 — 正面",
+          "sourcePage": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+          "bytes": 2193970,
+          "width": 1600,
+          "height": 1440,
+          "via": "direct",
+          "duplicate": false
+        },
+        {
+          "id": "thryft-back",
+          "assetId": "back-bc1fe2887e62",
+          "slot": "back",
+          "page": null,
+          "title": "Thryft 商品實拍 — 封底",
+          "sourcePage": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+          "bytes": 2140565,
+          "width": 1600,
+          "height": 1440,
+          "via": "direct",
+          "duplicate": false
+        },
+        {
+          "id": "thryft-booklet-spread",
+          "assetId": "booklet-104e72c4baae",
+          "slot": "booklet",
+          "page": null,
+          "title": "Thryft 商品實拍 — 歌詞本內頁跨頁",
+          "sourcePage": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+          "bytes": 1866535,
+          "width": 1600,
+          "height": 1440,
+          "via": "direct",
+          "duplicate": false
+        },
+        {
+          "id": "thryft-disc-cd",
+          "assetId": "disc-eeb433f4de9d",
+          "slot": "disc",
+          "page": 1,
+          "title": "Thryft 商品實拍 — CD 盤面",
+          "sourcePage": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+          "bytes": 1023490,
+          "width": 1600,
+          "height": 1440,
+          "via": "direct",
+          "duplicate": false
+        },
+        {
+          "id": "biggo-signed-tray-discs",
+          "assetId": "tray-75522630c2d4",
+          "slot": "tray",
+          "page": null,
+          "title": "BigGo / Yahoo 拍賣實拍 — 阿爾發簽名版（透明托盤、雙碟）",
+          "sourcePage": "https://biggo.com.tw/s/%E5%91%A8%E6%9D%B0%E5%80%AB%E4%B8%83%E9%87%8C%E9%A6%99",
+          "bytes": 777264,
+          "width": 1400,
+          "height": 1464,
+          "via": "direct",
+          "duplicate": false
+        },
+        {
+          "id": "biggo-obi-side",
+          "assetId": "other-2d5c6fc6b1ac",
+          "slot": "other",
+          "page": null,
+          "title": "BigGo / Yahoo 拍賣實拍 — 附側標及外紙盒",
+          "sourcePage": "https://biggo.com.tw/s/%E5%91%A8%E5%82%91%E5%80%AB%EF%BC%9A%E4%B8%83%E9%87%8C%E9%A6%99%20%E5%81%B4%E6%A8%99",
+          "bytes": 679980,
+          "width": 1400,
+          "height": 1549,
+          "via": "direct",
+          "duplicate": false
+        },
+        {
+          "id": "auction-8308605-obi-layout",
+          "assetId": "other-facacb3c4c50",
+          "slot": "other",
+          "page": null,
+          "title": "7788 收藏實拍 — 2004 阿爾發首版帶全頁側標外紙盒",
+          "sourcePage": "https://ecywang.com/pic/%E4%B8%83%E9%87%8C%E9%A6%99%E4%B8%93%E8%BE%91%E5%86%99%E7%9C%9F/",
+          "bytes": 401946,
+          "width": 1800,
+          "height": 1800,
+          "via": "direct",
+          "duplicate": false
+        }
+      ],
+      "failed": [],
+      "duplicates": [],
+      "excluded": [
+        {
+          "title": "淘寶 2004 台 JVR Sony 正版 CD+DVD（非環球再版）",
+          "url": "https://mobile-phone.taobao.com/chanpin/0c364e5905efc0525e6f171448e09202.html",
+          "reason": "不同發行版：JVR/Sony 台版 CD+DVD，內頁為粉色多折頁；不是當前綁定的 Alfa Music CD+VCD 2004 版，圖片僅作版式旁證，不納入素材"
+        },
+        {
+          "title": "haohuo 環球台版 CD+DVD+歌詞本",
+          "url": "https://haohuo.jinritemai.com/ecommerce/trade/detail/index.html?origin_type=old_h5&id=3773248661769814217",
+          "reason": "不同發行版：環球 CD+DVD 再版；不能併入當前 Release 素材"
+        },
+        {
+          "title": "知音人論壇 JVR 唱片 2004 台版抓軌帖",
+          "url": "https://www.zyrhires.com/forum.php?mod=viewthread&ordertype=1&tid=282",
+          "reason": "JVR CD+DVD 版且圖片帶論壇水印；僅作版式參考，不納入同版證據"
+        },
+        {
+          "title": "m58 七里香各版本商品圖",
+          "url": "http://www.m58.net/Product/102/4678.aspx",
+          "reason": "多為帶 m58.net 水印的商品圖，且涵蓋預購版、普通版、CD+DVD 版等不同版本；僅做版式旁證，不納入同版素材"
+        }
+      ],
+      "note": "公共销售/拍卖/收藏实拍只作同版旁证（trust < 0.80，不视为官方或用户平扫）；不同发行版图片不得混入当前 Release"
+    },
+    "library-cover": {
+      "provider": "library-cover",
+      "status": "audited",
+      "assetId": "front-8159acd6838a",
+      "duplicate": false,
+      "existingKind": "library-cover",
+      "existingTrust": 0.25,
+      "path": "C:\\Users\\32701\\AppData\\Local\\Temp\\cz-edge-test\\covers\\fa963efec28fa1d3.jpg",
+      "note": "曲库封面缓存：仅为曲库视觉图，不代表实体扫描"
+    }
+  },
+  "assets": [
+    {
+      "id": "front-0f09c8ed451e",
+      "slot": "front",
+      "page": null,
+      "kind": "caa-image",
+      "trust": 0.85,
+      "needsReview": false,
+      "file": {
+        "relativePath": "assets/front/0f09c8ed451e645b.jpg",
+        "bytes": 202541,
+        "sha256": "0f09c8ed451e645b265a9082735a74bf5c181ad40cf6433ee57c7c774f4e1ebe",
+        "width": 1200,
+        "height": 1200,
+        "format": "jpeg"
+      },
+      "source": {
+        "provider": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/bf546753-256b-43cb-9310-e78d5b341075/front-1200",
+        "sourceUrl": "https://coverartarchive.org/release/bf546753-256b-43cb-9310-e78d5b341075/front-1200",
+        "sourcePage": "",
+        "platform": "",
+        "sourceTitle": "",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "",
+        "downloadedVia": "wsrv-proxy",
+        "note": "",
+        "fetchedAt": "2026-12-25T11:20:42.224Z"
+      },
+      "match": {
+        "status": "release-bound",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": 0.85,
+        "note": "Cover Art Archive 图片直接挂载在该 Release 上；社区上传，非官方原始扫描"
+      },
+      "classification": {
+        "method": "caa-image-type",
+        "confidence": 0.95,
+        "needsReview": false
+      },
+      "note": "CAA front 图（经 wsrv 图片代理下载）"
+    },
+    {
+      "id": "front-8dbc0a3f6f04",
+      "slot": "front",
+      "page": null,
+      "kind": "public-listing-photo",
+      "trust": 0.72,
+      "needsReview": true,
+      "file": {
+        "relativePath": "assets/front/8dbc0a3f6f04fd82.png",
+        "bytes": 2193970,
+        "sha256": "8dbc0a3f6f04fd82368616070c0391044a8005390e6d4eb50851d7d602e685f9",
+        "width": 1600,
+        "height": 1440,
+        "format": "png"
+      },
+      "source": {
+        "provider": "public-web",
+        "url": "https://cdn.shopify.com/s/files/1/0110/0598/4849/files/2e488581-bbdf-4458-bdb1-b4812873f8d2.jpg_processed.png?v=1729233982&width=1600",
+        "sourceUrl": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+        "sourcePage": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+        "platform": "Thryft",
+        "sourceTitle": "七里香 by Jay Chou（Alfa Music / 2004 / Taiwan）",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "",
+        "downloadedVia": "direct",
+        "note": "",
+        "fetchedAt": "2026-12-25T11:20:50.975Z"
+      },
+      "match": {
+        "status": "probable-release",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": 0.8,
+        "note": "同一销售页图组中的盘面实拍印有目录号 AFD0429 B101007，与目标 Release 目录号一致；属同版销售实拍，非官方平扫"
+      },
+      "classification": {
+        "method": "provider-asserted",
+        "confidence": 0.9,
+        "needsReview": true
+      },
+      "note": "公共销售平台正面实拍（1600×1440），左下带 Parental Advisory 贴纸；应与 CAA 无贴纸正面区分使用，不能当官方平扫"
+    },
+    {
+      "id": "back-bc1fe2887e62",
+      "slot": "back",
+      "page": null,
+      "kind": "public-listing-photo",
+      "trust": 0.72,
+      "needsReview": true,
+      "file": {
+        "relativePath": "assets/back/bc1fe2887e625488.png",
+        "bytes": 2140565,
+        "sha256": "bc1fe2887e6254883fdb2941527a99017fb472d4a4845f6f95f395ac8fac7f9f",
+        "width": 1600,
+        "height": 1440,
+        "format": "png"
+      },
+      "source": {
+        "provider": "public-web",
+        "url": "https://cdn.shopify.com/s/files/1/0110/0598/4849/files/6ff1fdaa-be3b-48e7-a5b9-772091340488.jpg_processed.png?v=1729233982&width=1600",
+        "sourceUrl": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+        "sourcePage": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+        "platform": "Thryft",
+        "sourceTitle": "七里香 by Jay Chou（Alfa Music / 2004 / Taiwan）",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "",
+        "downloadedVia": "direct",
+        "note": "",
+        "fetchedAt": "2026-12-25T11:20:58.253Z"
+      },
+      "match": {
+        "status": "probable-release",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": 0.8,
+        "note": "同一销售页图组的盘面实拍印有目录号 AFD0429 B101007；封底曲目与 Alfa 版资料一致，视为高可信同版实拍"
+      },
+      "classification": {
+        "method": "provider-asserted",
+        "confidence": 0.9,
+        "needsReview": true
+      },
+      "note": "公共销售平台封底/曲目页实拍（1600×1440），白底裁切处理；非平扫，表面有轻微反光/边角磨痕"
+    },
+    {
+      "id": "booklet-104e72c4baae",
+      "slot": "booklet",
+      "page": null,
+      "kind": "public-listing-photo",
+      "trust": 0.72,
+      "needsReview": true,
+      "file": {
+        "relativePath": "assets/booklet/104e72c4baae9211.png",
+        "bytes": 1866535,
+        "sha256": "104e72c4baae921117178cbb8466d68b97fcc2c667c03171591119d79bbaebbe",
+        "width": 1600,
+        "height": 1440,
+        "format": "png"
+      },
+      "source": {
+        "provider": "public-web",
+        "url": "https://cdn.shopify.com/s/files/1/0110/0598/4849/files/2f8935fe-3e3e-4f79-860d-3f006970fb67.jpg_processed.png?v=1729233982&width=1600",
+        "sourceUrl": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+        "sourcePage": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+        "platform": "Thryft",
+        "sourceTitle": "七里香 by Jay Chou（Alfa Music / 2004 / Taiwan）",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "",
+        "downloadedVia": "direct",
+        "note": "",
+        "fetchedAt": "2026-12-25T11:21:03.892Z"
+      },
+      "match": {
+        "status": "probable-release",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": 0.78,
+        "note": "同一销售页图组含目录号 AFD0429 B101007 的碟面照片；此处只能证明同版销售商品含此跨页，页码未标"
+      },
+      "classification": {
+        "method": "provider-asserted",
+        "confidence": 0.9,
+        "needsReview": true
+      },
+      "note": "公共销售平台展开内页其中一跨页实拍（1600×1440，车内/车旁军装男子与黑色轿车）；非整本逐页，页码未知，装订中缝可见"
+    },
+    {
+      "id": "disc-eeb433f4de9d",
+      "slot": "disc",
+      "page": 1,
+      "kind": "public-listing-photo",
+      "trust": 0.75,
+      "needsReview": true,
+      "file": {
+        "relativePath": "assets/disc/eeb433f4de9d7b1f.png",
+        "bytes": 1023490,
+        "sha256": "eeb433f4de9d7b1f063d10aac208fcd762a8ba905b6134418ec7cf9b3252bea0",
+        "width": 1600,
+        "height": 1440,
+        "format": "png"
+      },
+      "source": {
+        "provider": "public-web",
+        "url": "https://cdn.shopify.com/s/files/1/0110/0598/4849/files/7e210372-d3dd-4724-a3ba-1e92128f4fac.jpg_processed.png?v=1729233981&width=1600",
+        "sourceUrl": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+        "sourcePage": "https://thryft.asia/products/%E4%B8%83%E9%87%8C%E9%A6%99",
+        "platform": "Thryft",
+        "sourceTitle": "七里香 by Jay Chou（Alfa Music / 2004 / Taiwan）",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "",
+        "downloadedVia": "direct",
+        "note": "",
+        "fetchedAt": "2026-12-25T11:21:06.314Z"
+      },
+      "match": {
+        "status": "catalog-match",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": 0.9,
+        "note": "CD 盘面清晰印有目录号 AFD0429 B101007 与 2004 Alfa Music 版权行，与目标 Release 目录号一致；盘面型号/编号为直接匹配证据"
+      },
+      "classification": {
+        "method": "provider-asserted",
+        "confidence": 0.9,
+        "needsReview": true
+      },
+      "note": "第一碟 CD 盘面实拍（1600×1440），可见 AFD0429 B101007、Alfa Music、vol.5、CD 字样；盘面有使用划痕，非平扫"
+    },
+    {
+      "id": "tray-75522630c2d4",
+      "slot": "tray",
+      "page": null,
+      "kind": "public-auction-photo",
+      "trust": 0.66,
+      "needsReview": true,
+      "file": {
+        "relativePath": "assets/tray/75522630c2d45d1f.jpg",
+        "bytes": 777264,
+        "sha256": "75522630c2d45d1f70819d6ccbb42e68e12592de43b4857a866830e9c853e765",
+        "width": 1400,
+        "height": 1464,
+        "format": "jpeg"
+      },
+      "source": {
+        "provider": "public-web",
+        "url": "https://aka.doubaocdn.com/l/d5EFD0zMkE",
+        "sourceUrl": "https://biggo.com.tw/s/%E5%91%A8%E6%9D%B0%E5%80%AB%E4%B8%83%E9%87%8C%E9%A6%99",
+        "sourcePage": "https://biggo.com.tw/s/%E5%91%A8%E6%9D%B0%E5%80%AB%E4%B8%83%E9%87%8C%E9%A6%99",
+        "platform": "BigGo（Yahoo 拍賣聚合）",
+        "sourceTitle": "周杰倫 七里香 阿爾發簽名版",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "",
+        "downloadedVia": "direct",
+        "note": "",
+        "fetchedAt": "2026-12-25T11:21:06.620Z"
+      },
+      "match": {
+        "status": "probable-release",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": 0.65,
+        "note": "阿爾發簽名版拍賣合照；包裝、透明托盤、CD/VCD 雙碟與歌迷卡等特徵接近目標 2004 Alfa 版，但照片未逐項顯示目錄號"
+      },
+      "classification": {
+        "method": "provider-asserted",
+        "confidence": 0.9,
+        "needsReview": true
+      },
+      "note": "1400×1464 拍賣實拍合照：下方兩只透明托盤與中軸清楚可見，托盤下透出背面印刷圖；左盤印 CD、右盤印 VCD 且有彩虹反光；上方另有簽名宣傳卡、預購禮與歌迷卡。非單件平拍，量產普通版托盤仍需實物復核"
+    },
+    {
+      "id": "other-2d5c6fc6b1ac",
+      "slot": "other",
+      "page": null,
+      "kind": "public-auction-photo",
+      "trust": 0.66,
+      "needsReview": true,
+      "file": {
+        "relativePath": "assets/other/2d5c6fc6b1acfddb.jpg",
+        "bytes": 679980,
+        "sha256": "2d5c6fc6b1acfddbba3078efdd5d2e26940038543255e52998666b5c1d71d391",
+        "width": 1400,
+        "height": 1549,
+        "format": "jpeg"
+      },
+      "source": {
+        "provider": "public-web",
+        "url": "https://aka.doubaocdn.com/l/ebvx5BL0Bf",
+        "sourceUrl": "https://biggo.com.tw/s/%E5%91%A8%E5%82%91%E5%80%AB%EF%BC%9A%E4%B8%83%E9%87%8C%E9%A6%99%20%E5%81%B4%E6%A8%99",
+        "sourcePage": "https://biggo.com.tw/s/%E5%91%A8%E5%82%91%E5%80%AB%EF%BC%9A%E4%B8%83%E9%87%8C%E9%A6%99%20%E5%81%B4%E6%A8%99",
+        "platform": "BigGo（Yahoo 拍賣聚合）",
+        "sourceTitle": "周杰倫 七里香（附側標及外紙盒）",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "",
+        "downloadedVia": "direct",
+        "note": "",
+        "fetchedAt": "2026-12-25T11:21:06.751Z"
+      },
+      "match": {
+        "status": "probable-release",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": 0.65,
+        "note": "拍賣標題明示附側標及外紙盒；照片無目錄號，版本（Alfa 或其他再版）待復核"
+      },
+      "classification": {
+        "method": "provider-asserted",
+        "confidence": 0.9,
+        "needsReview": true
+      },
+      "note": "1400×1549 拍賣實拍拼圖：上方為封底＋右側白色直幅 OBI（印「周杰倫 七里香 Jay」）；下方為透明寶石盒與外紙盒封面。可證明 OBI 與外紙盒存在，但沒有側脊邊視圖，不可當側脊平掃"
+    },
+    {
+      "id": "other-facacb3c4c50",
+      "slot": "other",
+      "page": null,
+      "kind": "public-auction-photo",
+      "trust": 0.68,
+      "needsReview": true,
+      "file": {
+        "relativePath": "assets/other/facacb3c4c501221.jpg",
+        "bytes": 401946,
+        "sha256": "facacb3c4c501221d1664744eb1625cd28690b636979e812c83eaa640365065a",
+        "width": 1800,
+        "height": 1800,
+        "format": "jpeg"
+      },
+      "source": {
+        "provider": "public-web",
+        "url": "https://pic13.997788.com/_pic_auction/00/08/30/86/8308605.jpg",
+        "sourceUrl": "https://ecywang.com/pic/%E4%B8%83%E9%87%8C%E9%A6%99%E4%B8%93%E8%BE%91%E5%86%99%E7%9C%9F/",
+        "sourcePage": "https://ecywang.com/pic/%E4%B8%83%E9%87%8C%E9%A6%99%E4%B8%93%E8%BE%91%E5%86%99%E7%9C%9F/",
+        "platform": "7788 收藏（經 ecywang 圖庫聚合）",
+        "sourceTitle": "周杰倫 七里香 Jay CD VCD 2004年阿爾發首版 帶全頁側標外紙盒",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "",
+        "downloadedVia": "direct",
+        "note": "",
+        "fetchedAt": "2026-12-25T11:21:06.837Z"
+      },
+      "match": {
+        "status": "probable-release",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": 0.7,
+        "note": "拍賣/收藏標題明示 2004 阿爾發首版 CD+VCD、全頁側標與外紙盒；照片可見雙碟、封底曲目與側標，但無目錄號近攝，仍需開盒核對"
+      },
+      "classification": {
+        "method": "provider-asserted",
+        "confidence": 0.9,
+        "needsReview": true
+      },
+      "note": "1800×1800 收藏實拍拼圖：全頁白色側標（OBI）、封底、外紙盒、歌詞本封面（車內軍裝照）、兩張光盤與打開的托盤盒；右下角有 7788 水印。適合做包裝/OBI 存在性旁證，不適合直接當單件平掃或貼圖"
+    },
+    {
+      "id": "front-8159acd6838a",
+      "slot": "front",
+      "page": null,
+      "kind": "library-cover",
+      "trust": 0.25,
+      "needsReview": true,
+      "file": {
+        "relativePath": "assets/front/8159acd6838a238e.jpg",
+        "bytes": 564946,
+        "sha256": "8159acd6838a238e5f731fe26a3da1750893ada0c5e3a8ef4d71ab68821c91c3",
+        "width": 1264,
+        "height": 1400,
+        "format": "jpeg"
+      },
+      "source": {
+        "provider": "library-cover",
+        "url": "",
+        "sourceUrl": "",
+        "sourcePage": "",
+        "platform": "",
+        "sourceTitle": "",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "originalPath": "C:\\Users\\32701\\AppData\\Local\\Temp\\cz-edge-test\\covers\\fa963efec28fa1d3.jpg",
+        "downloadedVia": "",
+        "note": "曲库封面缓存：仅为曲库视觉图，不代表实体扫描",
+        "fetchedAt": "2026-12-25T11:21:06.844Z"
+      },
+      "match": {
+        "status": "unverified",
+        "releaseMbId": "bf546753-256b-43cb-9310-e78d5b341075",
+        "confidence": null,
+        "note": "曲库封面，仅作弱参考"
+      },
+      "classification": {
+        "method": "explicit",
+        "confidence": 1,
+        "needsReview": false
+      },
+      "note": "曲库封面缓存：仅为曲库视觉图，不代表实体扫描"
+    }
+  ],
+  "components": [
+    {
+      "id": "slipcase",
+      "kind": "slipcase",
+      "name": "外层纸质滑套",
+      "material": "印刷卡纸",
+      "dimensions": {
+        "widthCm": 12.9,
+        "heightCm": 14.62,
+        "depthCm": 1.3,
+        "status": "estimated",
+        "source": "历史资料估算（包裹标准宝石盒的余量假设）",
+        "note": "没有官方或实测尺寸；纸厚、覆膜/烫印工艺未知。BigGo「阿爾發簽名版」拍賣照頂部可見左側半圓缺口，但僅為外觀旁證"
+      },
+      "evidence": "estimate + public-photo-presence",
+      "confidence": 0.5,
+      "notes": "公共拍賣/收藏照可確認紙滑套存在、正背面印有專輯封面與封底圖；開口方向、紙厚與精確尺寸仍待實物量測，不將估算說成實測。"
+    },
+    {
+      "id": "jewel-case",
+      "kind": "jewel-case",
+      "name": "内装透明标准 CD 宝石盒",
+      "material": "透明聚苯乙烯盒壳（透明托盘）",
+      "dimensions": {
+        "widthCm": 14.2,
+        "heightCm": 12.5,
+        "depthCm": 1.04,
+        "status": "verified",
+        "source": "CD 标准宝石盒通用工业规格（非本专辑单件实测）",
+        "note": "宽 142mm × 高 125mm × 厚 10.4mm；盒脊厚度受内页/托盘影响，未单独测量本实物"
+      },
+      "evidence": "standard-reference + public-photo",
+      "confidence": 0.9,
+      "notes": "BigGo 与 7788 公共实拍显示为透明宝石盒、透明托盘（非黑色托盘）；盒壳实际厚度与盒盖内侧有无印刷/贴纸仍需实物复核。"
+    },
+    {
+      "id": "tray",
+      "kind": "tray",
+      "name": "内托盘",
+      "material": "透明塑料托盘（托盤下透出背面印刷圖）",
+      "dimensions": {
+        "widthCm": 12.5,
+        "heightCm": 14.2,
+        "depthCm": 0.6,
+        "status": "estimated",
+        "source": "按标准宝石盒内托盘估算（非本实物实测）",
+        "note": "未取得单件平拍或实测；仅从公共实拍确认其为透明托盘、下方透出印刷底图，盘扣/中轴结构与具体厚度待确认"
+      },
+      "evidence": "public-photo + estimate",
+      "confidence": 0.55,
+      "notes": "BigGo「阿爾發簽名版」拍賣合照與 7788 阿爾發首版收藏照可見透明托盤與中軸，托盤下透出印刷底圖；舊檔案「黑色托盤」假設作廢。普通量產版托盤結構仍需實物或單件平拍確認。"
+    },
+    {
+      "id": "disc-1",
+      "kind": "disc",
+      "name": "CD 盘面（第一碟）",
+      "material": "标准 CD（银白印刷盘面）",
+      "dimensions": {
+        "diameterCm": 12,
+        "thicknessCm": 0.12,
+        "holeDiameterCm": 1.5,
+        "status": "verified",
+        "source": "CD 标准规格",
+        "note": "盘面印刷依据公开实拍描述，非本实物逐件测量"
+      },
+      "evidence": "standard-reference + public-photo",
+      "confidence": 0.85,
+      "notes": "Thryft 销售页同版 CD 盘面实拍（1600×1440）清晰印有目录号 AFD0429 B101007、Alfa Music 版权行与 CD 标识；盘面有使用划痕，属公共商品实拍而非官方平扫。"
+    },
+    {
+      "id": "disc-2",
+      "kind": "disc",
+      "name": "第二碟（VCD）",
+      "material": "标准 VCD 光盘（白色印刷盘面，强光下可见彩虹反光）",
+      "dimensions": {
+        "diameterCm": 12,
+        "thicknessCm": 0.12,
+        "holeDiameterCm": 1.5,
+        "status": "verified",
+        "source": "VCD 标准 12 cm 规格（非本实物逐件实测）",
+        "note": "公共实拍显示第二碟为 VCD（盘面印 VCD 字样），与 MusicBrainz 载体 CD+VCD 一致；厚度按标准光盘参考"
+      },
+      "evidence": "public-photo + standard-reference",
+      "confidence": 0.65,
+      "notes": "BigGo「阿爾發簽名版」合照右盤與 7788 首版收藏照可見第二碟；盤面完整平掃仍缺，不能只憑合照聲稱已取得第二碟平扫。"
+    },
+    {
+      "id": "booklet",
+      "kind": "booklet",
+      "name": "歌词本 / 内页",
+      "material": "印刷纸",
+      "dimensions": {
+        "widthCm": 12,
+        "heightCm": 12,
+        "status": "estimated",
+        "source": "通用 CD 歌词本尺寸估算（闭合态约 120mm 方形）",
+        "note": "页数、折页形式（骑马钉/折页/经折页长条）、纸张和印刷工艺未取得真实资料"
+      },
+      "evidence": "estimate + public-photo",
+      "confidence": 0.55,
+      "notes": "公共实拍已见两类页面：Thryft 展开跨页（军官与黑色轿车）和 7788 首版实拍中的歌词本封面（车内军装照）；仅局部页面，頁碼未知，整本逐页平扫仍缺。"
+    },
+    {
+      "id": "spine-print",
+      "kind": "spine-print",
+      "name": "侧脊印刷信息",
+      "material": "印刷",
+      "dimensions": {
+        "value": null,
+        "status": "unknown",
+        "source": "",
+        "note": "尚无侧脊平扫/正拍；外层滑套侧脊与内盒书脊的印刷均未确认"
+      },
+      "evidence": "metadata-only",
+      "confidence": 0.15,
+      "notes": "公共实拍能看到白色 OBI 側標的正面與封底，但沒有滑套側脊/內盒書脊邊視圖；不生成文字或色帶。"
+    },
+    {
+      "id": "obi",
+      "kind": "obi",
+      "name": "侧标 / OBI（白色全页侧标）",
+      "material": "白色印刷纸质侧标",
+      "dimensions": {
+        "value": null,
+        "status": "unknown",
+        "source": "",
+        "note": "公共实拍可见白色直幅侧标（印「周杰倫 七里香 Jay」与红白 VCD 宣传字样），但无精确尺寸、折法或贴附方式资料"
+      },
+      "evidence": "public-photo-evidence",
+      "confidence": 0.6,
+      "notes": "BigGo「附側標及外紙盒」實拍與 7788「阿爾發首版帶全頁側標外紙盒」收藏照可證實 2004 阿爾發首版存在白色 OBI；是否所有量產版均附、以及精確尺寸待實物確認。"
+    }
+  ],
+  "packaging": {
+    "type": "slipcase-jewel-obi",
+    "label": "纸滑套 + 内装透明宝石盒 + 白色侧标/OBI（公共实拍佐证）",
+    "evidence": "public-photo-evidence",
+    "note": "Thryft 同版销售实拍、BigGo「附側標及外紙盒」拍賣照、7788「2004 阿爾發首版帶全頁側標外紙盒」收藏照均显示外层纸滑套与标准透明宝石盒；其中多张可见白色直幅侧标（OBI）。这些是商品/收藏实拍而非平扫，滑套与盒体尺寸仍未实测。"
+  },
+  "completeness": {
+    "evaluatedAt": "2026-12-25T11:22:02.690Z",
+    "coverage": {
+      "percent": 54,
+      "presentSlots": 6,
+      "coveredSlots": 1,
+      "totalSlots": 7,
+      "requiredUsable": 4,
+      "requiredTotal": 4,
+      "slots": {
+        "front": {
+          "id": "front",
+          "label": "正面",
+          "component": "封面 / 盒盖",
+          "required": true,
+          "weight": 18,
+          "status": "covered",
+          "statusLabel": "已覆盖（可信社区/用户扫描或实拍）",
+          "bestTrust": 0.85,
+          "count": 3,
+          "assetIds": [
+            "front-0f09c8ed451e",
+            "front-8dbc0a3f6f04",
+            "front-8159acd6838a"
+          ],
+          "bestAssetId": "front-0f09c8ed451e"
+        },
+        "back": {
+          "id": "back",
+          "label": "背面",
+          "component": "封底 / 曲目页",
+          "required": true,
+          "weight": 14,
+          "status": "partial",
+          "statusLabel": "部分（公共实拍/辅助图，待复核或非平扫）",
+          "bestTrust": 0.72,
+          "count": 1,
+          "assetIds": [
+            "back-bc1fe2887e62"
+          ],
+          "bestAssetId": "back-bc1fe2887e62"
+        },
+        "booklet": {
+          "id": "booklet",
+          "label": "歌词本",
+          "component": "歌词本 / 内页",
+          "required": true,
+          "weight": 20,
+          "status": "partial",
+          "statusLabel": "部分（公共实拍/辅助图，待复核或非平扫）",
+          "bestTrust": 0.72,
+          "count": 1,
+          "assetIds": [
+            "booklet-104e72c4baae"
+          ],
+          "bestAssetId": "booklet-104e72c4baae"
+        },
+        "disc": {
+          "id": "disc",
+          "label": "CD 盘面",
+          "component": "光盘印刷面",
+          "required": true,
+          "weight": 16,
+          "status": "partial",
+          "statusLabel": "部分（公共实拍/辅助图，待复核或非平扫）",
+          "bestTrust": 0.75,
+          "count": 1,
+          "assetIds": [
+            "disc-eeb433f4de9d"
+          ],
+          "bestAssetId": "disc-eeb433f4de9d"
+        },
+        "tray": {
+          "id": "tray",
+          "label": "内托盘",
+          "component": "托盘 / 盘扣",
+          "required": false,
+          "weight": 10,
+          "status": "partial",
+          "statusLabel": "部分（公共实拍/辅助图，待复核或非平扫）",
+          "bestTrust": 0.66,
+          "count": 1,
+          "assetIds": [
+            "tray-75522630c2d4"
+          ],
+          "bestAssetId": "tray-75522630c2d4"
+        },
+        "spine": {
+          "id": "spine",
+          "label": "侧脊",
+          "component": "侧脊 / 书脊",
+          "required": false,
+          "weight": 10,
+          "status": "missing",
+          "statusLabel": "缺失",
+          "bestTrust": 0,
+          "count": 0,
+          "assetIds": [],
+          "bestAssetId": null
+        },
+        "other": {
+          "id": "other",
+          "label": "其他印刷品",
+          "component": "侧标 / OBI / 贴纸 / 海报 / 回函",
+          "required": false,
+          "weight": 12,
+          "status": "partial",
+          "statusLabel": "部分（公共实拍/辅助图，待复核或非平扫）",
+          "bestTrust": 0.68,
+          "count": 2,
+          "assetIds": [
+            "other-facacb3c4c50",
+            "other-2d5c6fc6b1ac"
+          ],
+          "bestAssetId": "other-facacb3c4c50"
+        }
+      }
+    },
+    "evidence": {
+      "verifiedScans": [],
+      "communityScans": [
+        "front"
+      ],
+      "auxiliaryPhotos": [
+        "back",
+        "booklet",
+        "disc",
+        "tray",
+        "other"
+      ],
+      "coverOnly": [],
+      "missingSlots": [
+        "spine"
+      ],
+      "reliableDimensions": [
+        "jewel-case",
+        "disc-1",
+        "disc-2"
+      ],
+      "estimatedDimensions": [
+        "slipcase",
+        "tray",
+        "booklet"
+      ],
+      "unknownDimensions": [
+        "spine-print",
+        "obi"
+      ],
+      "knownParts": [
+        "jewel-case",
+        "disc-1",
+        "disc-2",
+        "obi"
+      ],
+      "estimatedParts": [
+        "slipcase",
+        "tray",
+        "booklet"
+      ],
+      "unknownParts": [
+        "spine-print"
+      ],
+      "dimensionsLegend": {
+        "verified": "可靠尺寸（标准/公开规格/实测）",
+        "estimated": "估算尺寸（仅作参考）",
+        "unknown": "未知尺寸"
+      }
+    },
+    "tier": {
+      "key": "partial-real-evidence",
+      "label": "B · 部分真实素材 + 可靠核心尺寸"
+    },
+    "gaps": [
+      {
+        "slot": "back",
+        "label": "背面",
+        "status": "partial",
+        "required": true,
+        "weight": 14,
+        "assetIds": [
+          "back-bc1fe2887e62"
+        ],
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+        "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+      },
+      {
+        "slot": "booklet",
+        "label": "歌词本",
+        "status": "partial",
+        "required": true,
+        "weight": 20,
+        "assetIds": [
+          "booklet-104e72c4baae"
+        ],
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+        "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+      },
+      {
+        "slot": "disc",
+        "label": "CD 盘面",
+        "status": "partial",
+        "required": true,
+        "weight": 16,
+        "assetIds": [
+          "disc-eeb433f4de9d"
+        ],
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+        "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+      },
+      {
+        "slot": "tray",
+        "label": "内托盘",
+        "status": "partial",
+        "required": false,
+        "weight": 10,
+        "assetIds": [
+          "tray-75522630c2d4"
+        ],
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+        "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+      },
+      {
+        "slot": "spine",
+        "label": "侧脊",
+        "status": "missing",
+        "required": false,
+        "weight": 10,
+        "assetIds": [],
+        "reason": "尚未获取该部位的图片/扫描",
+        "recommendation": "上传盒体侧脊平扫/平拍，保持文字水平或垂直正向"
+      },
+      {
+        "slot": "other",
+        "label": "其他印刷品",
+        "status": "partial",
+        "required": false,
+        "weight": 12,
+        "assetIds": [
+          "other-facacb3c4c50",
+          "other-2d5c6fc6b1ac"
+        ],
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+        "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+      }
+    ],
+    "needsReview": [
+      "front-8dbc0a3f6f04",
+      "back-bc1fe2887e62",
+      "booklet-104e72c4baae",
+      "disc-eeb433f4de9d",
+      "tray-75522630c2d4",
+      "other-2d5c6fc6b1ac",
+      "other-facacb3c4c50",
+      "front-8159acd6838a"
+    ]
+  },
+  "missing": [
+    {
+      "slot": "back",
+      "label": "背面",
+      "status": "partial",
+      "required": true,
+      "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+      "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+    },
+    {
+      "slot": "booklet",
+      "label": "歌词本",
+      "status": "partial",
+      "required": true,
+      "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+      "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+    },
+    {
+      "slot": "disc",
+      "label": "CD 盘面",
+      "status": "partial",
+      "required": true,
+      "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+      "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+    },
+    {
+      "slot": "tray",
+      "label": "内托盘",
+      "status": "partial",
+      "required": false,
+      "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+      "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+    },
+    {
+      "slot": "spine",
+      "label": "侧脊",
+      "status": "missing",
+      "required": false,
+      "reason": "尚未获取该部位的图片/扫描",
+      "recommendation": "上传盒体侧脊平扫/平拍，保持文字水平或垂直正向"
+    },
+    {
+      "slot": "other",
+      "label": "其他印刷品",
+      "status": "partial",
+      "required": false,
+      "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准",
+      "recommendation": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类"
+    }
+  ],
+  "nextPlan": {
+    "manualUploadQueue": [
+      {
+        "slot": "back",
+        "label": "背面",
+        "status": "partial",
+        "required": true,
+        "priority": "P0",
+        "action": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类",
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准"
+      },
+      {
+        "slot": "booklet",
+        "label": "歌词本",
+        "status": "partial",
+        "required": true,
+        "priority": "P0",
+        "action": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类",
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准"
+      },
+      {
+        "slot": "disc",
+        "label": "CD 盘面",
+        "status": "partial",
+        "required": true,
+        "priority": "P0",
+        "action": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类",
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准"
+      },
+      {
+        "slot": "spine",
+        "label": "侧脊",
+        "status": "missing",
+        "required": false,
+        "priority": "P1",
+        "action": "上传盒体侧脊平扫/平拍，保持文字水平或垂直正向",
+        "reason": "尚未获取该部位的图片/扫描"
+      },
+      {
+        "slot": "tray",
+        "label": "内托盘",
+        "status": "partial",
+        "required": false,
+        "priority": "P2",
+        "action": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类",
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准"
+      },
+      {
+        "slot": "other",
+        "label": "其他印刷品",
+        "status": "partial",
+        "required": false,
+        "priority": "P2",
+        "action": "补充用户原始平扫/实拍；若已有图请确认是否同一发行版本，必要时重新裁切/更正分类",
+        "reason": "已有公共销售/拍卖实拍、辅助图或历史参考图，但非官方/用户平扫（或来源仍待复核），未达到可信扫描标准"
+      }
+    ],
+    "phase2Plan": [
+      {
+        "id": "2A",
+        "title": "按已收集的真实素材重建独立的实体组件模型",
+        "prerequisites": [
+          "按 queue 补齐 P0/P1 平扫或实拍",
+          "每一份上传素材与当前 Release 绑定"
+        ],
+        "work": [
+          "只对有实测尺寸+真实照片的组件出细节模型（滑套、盒壳、托盘、盘面、歌词本逐件独立建模）",
+          "资料不足的组件保持“已知部分还原”，不补齐猜测细节、不用标准盒一套通吃",
+          "所有未知尺寸继续显式标记 estimated / unknown，模型字段保留尺寸 provenance"
+        ]
+      },
+      {
+        "id": "2B",
+        "title": "素材—组件映射与校验",
+        "prerequisites": [
+          "Phase 1 bundle.json 中存在真实素材"
+        ],
+        "work": [
+          "把 front/back/tray/disc/spine 的像素证据绑定到对应 3D 组件贴图与几何",
+          "为每个组件输出“证据来源/可信度/尺寸状态”的可见数据（只在内部审计与交付说明中体现，不做弹窗式引导）"
+        ]
+      },
+      {
+        "id": "2C",
+        "title": "在素材与建模通过验证后，再接入 Collection 展示层",
+        "prerequisites": [
+          "至少一套发行版本达到 partial-real-evidence 及以上，并完成组件级验收"
+        ],
+        "work": [
+          "按组件类型注册独立装配器，而不是单一通用包装模型",
+          "先离线生成校验图，再回到展馆/鉴赏态接入；素材不足的专辑不伪造 3D 细节"
+        ]
+      }
+    ]
+  },
+  "collectionLog": [
+    {
+      "at": "2026-12-25T11:19:37.869Z",
+      "step": "musicbrainz",
+      "message": "搜索 Release Group：周杰伦 - 七里香"
+    },
+    {
+      "at": "2026-12-25T11:19:56.374Z",
+      "step": "musicbrainz",
+      "message": "选中 Release Group：七里香 / 周杰倫（f13d05fa-0e8d-3731-be94-2ca5cfaf5dc0，匹配分 100）",
+      "data": {
+        "score": 100,
+        "evidence": [
+          "标题精确匹配",
+          "艺人精确匹配（含简繁归一）",
+          "首发年份 2004"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-25T11:19:56.374Z",
+      "step": "musicbrainz",
+      "message": "拉取该 Release Group 下的具体发行版本…"
+    },
+    {
+      "at": "2026-12-25T11:20:02.236Z",
+      "step": "musicbrainz",
+      "message": "绑定发行版本：七里香 / 2004-08-03 / TW / CD + VCD（bf546753-256b-43cb-9310-e78d5b341075）",
+      "data": {
+        "score": 100,
+        "confidence": "high"
+      }
+    },
+    {
+      "at": "2026-12-25T11:20:02.236Z",
+      "step": "coverart",
+      "message": "查询 Cover Art Archive：release bf546753-256b-43cb-9310-e78d5b341075"
+    },
+    {
+      "at": "2026-12-25T11:20:42.228Z",
+      "step": "coverart",
+      "message": "CAA 完成：ok-via-probe，发现 1 个可用部位，下载成功 1，失败 0"
+    },
+    {
+      "at": "2026-12-25T11:20:42.228Z",
+      "step": "discogs",
+      "message": "Discogs 作为可选补充源…"
+    },
+    {
+      "at": "2026-12-25T11:20:42.228Z",
+      "step": "discogs",
+      "message": "Discogs：skipped（未配置 DISCOGS_TOKEN；Discogs 仅作为可选补充源）"
+    },
+    {
+      "at": "2026-12-25T11:20:42.228Z",
+      "step": "public-web",
+      "message": "拉取档案中审核过的公共销售/拍卖实拍（仅作同版旁证）…"
+    },
+    {
+      "at": "2026-12-25T11:21:06.840Z",
+      "step": "public-web",
+      "message": "公共网络实拍补充：下载成功 7、重复跳过 0、失败 0、主动排除不同版本 4"
+    }
+  ]
+}

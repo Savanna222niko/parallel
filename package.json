@@ -1,0 +1,20 @@
+{
+  "name": "parallel",
+  "productName": "parallel",
+  "version": "0.1.0",
+  "description": "parallel — iPod nano5 Cover Flow x Liquid Glass music player",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "leafthrough": "^0.1.8",
+    "music-metadata": "^10.6.0",
+    "opencc-js": "^1.4.2",
+    "three": "^0.186.1"
+  }
+}

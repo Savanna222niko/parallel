@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="2924" viewBox="0 0 260 2924" role="img" aria-label="周杰倫 七里香 侧脊重建">
+  <defs>
+    <linearGradient id="paperShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity=".38"/>
+      <stop offset=".12" stop-color="#000" stop-opacity=".08"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".055"/>
+      <stop offset=".86" stop-color="#000" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".44"/>
+    </linearGradient>
+    <filter id="paperGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="2" seed="11"/>
+      <feColorMatrix values="0 0 0 0 .95 0 0 0 0 .9 0 0 0 0 .8 .45 .45 .45 0 -.58"/>
+      <feComposite in2="SourceAlpha" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="260" height="2924" fill="#151413"/>
+  <rect width="260" height="2924" filter="url(#paperGrain)" opacity=".34"/>
+  <rect width="260" height="2924" fill="url(#paperShade)"/>
+  <text x="130" y="152.05" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21.32" font-weight="600" letter-spacing="5.72" fill="#ece4d6" fill-opacity=".64">ALFA MUSIC</text>
+  <line x1="78" x2="182" y1="192.98" y2="192.98" stroke="#8d7c63" stroke-opacity=".55" stroke-width="1.5"/>
+  <text x="130" y="603.53" text-anchor="middle" font-family="'KaiTi','STKaiti','Kaiti SC','Songti SC','STSong',serif" font-size="58.5" fill="#ece4d6" fill-opacity=".86">周</text><text x="130" y="670.22" text-anchor="middle" font-family="'KaiTi','STKaiti','Kaiti SC','Songti SC','STSong',serif" font-size="58.5" fill="#ece4d6" fill-opacity=".86">杰</text><text x="130" y="736.91" text-anchor="middle" font-family="'KaiTi','STKaiti','Kaiti SC','Songti SC','STSong',serif" font-size="58.5" fill="#ece4d6" fill-opacity=".86">倫</text><text x="130" y="873.12" text-anchor="middle" font-family="'KaiTi','STKaiti','Kaiti SC','Songti SC','STSong',serif" font-size="119.6" fill="#ece4d6">七</text><text x="130" y="1009.47" text-anchor="middle" font-family="'KaiTi','STKaiti','Kaiti SC','Songti SC','STSong',serif" font-size="119.6" fill="#ece4d6">里</text><text x="130" y="1145.81" text-anchor="middle" font-family="'KaiTi','STKaiti','Kaiti SC','Songti SC','STSong',serif" font-size="119.6" fill="#ece4d6">香</text>
+  <text x="130" y="1246.28" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="78" letter-spacing="1" fill="#ece4d6">Jay</text>
+  <line x1="88.4" x2="171.6" y1="2643.2" y2="2643.2" stroke="#8d7c63" stroke-opacity=".5" stroke-width="1.4"/>
+  <text x="130" y="2736.8" text-anchor="middle" font-family="'Cascadia Mono',Consolas,ui-monospace,monospace" font-size="23.92" letter-spacing="2.08" fill="#9a9082">AFD0429 B101007</text>
+  <text x="130" y="2791.4" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20.28" letter-spacing="3.12" fill="#9a9082" fill-opacity=".82">CD + VCD · 2004 · TW</text>
+  <rect x=".6" y=".6" width="258.8" height="2922.8" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="1.2"/>
+</svg>

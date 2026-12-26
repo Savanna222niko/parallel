@@ -1,0 +1,11 @@
+# link
+
+- 版本：2.1.2
+- 许可证（package.json）：MIT
+- 类别：传递依赖（运行时）
+- 仓库 / 主页：privatenumber/link
+- 作者：Hiroki Osame
+- 本地路径：node_modules/link
+- 随包许可文件：包内未附许可文件
+
+> 本目录由 parallel 项目在 2026-12-26 从 node_modules 自动整理；许可证原文保持原样，未修改。
